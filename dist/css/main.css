@@ -273,7 +273,7 @@ section {
   overflow-x: hidden;
 }
 .letter-section .content {
-  aspect-ratio: 500/954;
+  aspect-ratio: 500/956;
   width: 100%;
   position: relative;
 }
@@ -343,7 +343,7 @@ section {
   font-size: 9.11px;
   line-height: 2;
   margin-top: 4%;
-  padding: 0 31%;
+  padding: 0 30%;
   text-align: justify;
   text-align-last: center;
 }
@@ -903,12 +903,14 @@ section {
   width: 100%;
 }
 .end .content {
-  aspect-ratio: 500/603;
+  aspect-ratio: 500/750;
   width: 100%;
-  background: url("../../assets/images/end_bg.jpg") no-repeat center/cover;
+  background: url("../../assets/images/end_bg.png") no-repeat center/cover;
   display: flex;
-  justify-content: center;
+  justify-content: start;
   align-items: center;
+  flex-direction: column;
+  padding-top: 10%;
 }
 .end .content .text-block {
   max-width: 338px;
@@ -932,6 +934,102 @@ section {
 @media (max-width: 500px) {
   .end .content .text-block {
     max-width: 67.6vw;
+  }
+}
+.end .content .countdown {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 5%;
+}
+.end .content .countdown .divider img {
+  width: 32px;
+  height: auto;
+  margin-bottom: 5%;
+}
+.end .content .countdown .title {
+  font-size: 45px;
+  font-family: "MTDPortrait", sans-serif;
+  line-height: 1;
+  margin-bottom: 1%;
+  color: #231f20;
+}
+.end .content .countdown .sub_text {
+  margin: 5% 0 5%;
+  letter-spacing: 1.4px;
+  font-family: "SVN-GothamBook", sans-serif;
+  color: #231f20;
+  font-size: 12px;
+}
+.end .content .countdown .countdown-box {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+  width: 85%;
+  gap: 3%;
+}
+.end .content .countdown .countdown-box .time-box {
+  text-align: center;
+  flex: 1;
+  background: rgba(253, 229, 234, 0.5);
+  border: 1px solid rgb(201, 129, 142);
+  color: rgb(201, 135, 150);
+  padding: 2% 0;
+  border-radius: 10px;
+  position: relative;
+}
+.end .content .countdown .countdown-box .time-box .number {
+  font-size: 32px;
+  font-weight: 100;
+  line-height: 1;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  z-index: 1;
+  position: relative;
+}
+.end .content .countdown .countdown-box .time-box .label {
+  font-size: 10.5px;
+  letter-spacing: 1px;
+  font-weight: 500;
+  z-index: 1;
+  position: relative;
+}
+.end .content .countdown .invite_text {
+  margin: 25% 0 8%;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: 2px;
+}
+.end .content .countdown .cake_img img {
+  max-width: 78px;
+}
+@media (max-width: 500px) {
+  .end .content .countdown .divider img {
+    width: 6.4vw;
+  }
+  .end .content .countdown .title {
+    font-size: 9vw;
+  }
+  .end .content .countdown .sub_text {
+    font-size: 2.4vw;
+  }
+  .end .content .countdown .countdown-box .time-box .number {
+    font-size: 6.4vw;
+  }
+  .end .content .countdown .countdown-box .time-box .label {
+    font-size: 2.1vw;
+    letter-spacing: 0.2vw;
+  }
+  .end .content .countdown .invite_text {
+    font-size: 4.8vw;
+    letter-spacing: 0.4vw;
+  }
+  .end .content .countdown .cake_img img {
+    max-width: 15.6vw;
   }
 }
 
