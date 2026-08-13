@@ -9,7 +9,7 @@
     left: 50%;
     transform: translateX(-50%);
     z-index: 100;
-
+    overflow-x: hidden;
 
     .content {
         aspect-ratio: 500 / 728;
