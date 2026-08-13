@@ -28,7 +28,7 @@
             justify-content: flex-end;
             padding-top: 10%;
 
-            .item {
+            .tl-item {
                 @include flex-center;
                 align-items: center;
                 flex-direction: column;
@@ -61,7 +61,7 @@
                 }
             }
 
-            .item:nth-child(2) {
+            .tl-item:nth-child(2) {
                 .icon {
                     // max-width: 27px;
                 }
@@ -74,7 +74,7 @@
             }
 
             .timeline-items {
-                .item {
+                .tl-item {
                     .icon {
                         max-width: calc((22 / 500) * 100vw);
                     }

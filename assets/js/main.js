@@ -350,10 +350,10 @@
     if (!section) return;
 
     const content = section.querySelector(".timeline-content");
-    const bg = section.querySelector(".cover-bg");
+    // const bg = section.querySelector(".cover-bg");
     // const divider = section.querySelector(".divider-flower");
-    const title = section.querySelector(".timeline-title");
-    const items = section.querySelectorAll(".timeline-item");
+    // const title = section.querySelector(".timeline-title");
+    const items = section.querySelectorAll(".tl-item");
 
     const tl = gsap.timeline({
       scrollTrigger: {
@@ -405,8 +405,8 @@
     // =========================
     items.forEach((item, index) => {
       const icon = item.querySelector(".icon-animate");
-      const time = item.querySelector(".time");
-      const label = item.querySelector(".label");
+      const time = item.querySelector(".time-and-title");
+      // const label = item.querySelector(".label");
       const overlap = index === 0 ? 0 : 0.2 + index * 0.1;
 
       // Item fade
@@ -451,18 +451,18 @@
       }
 
       // Time fade
-      if (label) {
-        tl.from(
-          label,
-          {
-            opacity: 0,
-            x: -50,
-            duration: 1,
-            ease: "power2.out"
-          },
-          "<0.2"
-        );
-      }
+      // if (label) {
+      //   tl.from(
+      //     label,
+      //     {
+      //       opacity: 0,
+      //       x: -50,
+      //       duration: 1,
+      //       ease: "power2.out"
+      //     },
+      //     "<0.2"
+      //   );
+      // }
     });
   }
 
