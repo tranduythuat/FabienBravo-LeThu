@@ -83,7 +83,7 @@
                     flex: 1;
                     background: rgba($secondary-color, 0.5);
                     border: 1px solid rgba(201, 129, 142);
-                    // backdrop-filter: blur(2px);
+                    backdrop-filter: blur(1px);
                     color: rgb(201, 135, 150);
                     padding: 2% 0;
                     border-radius: 10px;
@@ -111,7 +111,7 @@
                     //     position: absolute;
                     //     inset: 0;
                     //     background-color: rgba($secondary-color, 0.55);
-                    //     filter: blur(2px);
+                    //     filter: blur(7px);
                     //     transform: scale(1.1);
                     //     z-index: 0;
                     // }

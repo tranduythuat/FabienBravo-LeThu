@@ -978,6 +978,7 @@ section {
   flex: 1;
   background: rgba(253, 229, 234, 0.5);
   border: 1px solid rgb(201, 129, 142);
+  backdrop-filter: blur(1px);
   color: rgb(201, 135, 150);
   padding: 2% 0;
   border-radius: 10px;
