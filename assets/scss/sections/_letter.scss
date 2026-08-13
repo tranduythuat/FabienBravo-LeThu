@@ -1,0 +1,57 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.letter-section {
+    width: 100%;
+    max-width: 500px;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+
+
+    .content {
+        aspect-ratio: 500 / 728;
+        width: 100%;
+        position: relative;
+
+        img {
+            position: absolute;
+
+            &.left {
+                max-width: 250px;
+                top: 0;
+                left: 0;
+            }
+
+            &.right {
+                max-width: 250px;
+                top: 0;
+                right: 0;
+                opacity: 1;
+            }
+
+            &.wax {
+                max-width: 100%;
+                top: 45%;
+            }
+        }
+    }
+
+    @media (max-width: 500px) {
+        max-width: calc((500 / 500) * 100vw);
+
+        .content {
+            img {
+                &.left {
+                    max-width: calc((250 / 500) * 100vw);
+                }
+
+                &.right {
+                    max-width: calc((250 / 500) * 100vw);
+                }
+            }
+        }
+    }
+}
