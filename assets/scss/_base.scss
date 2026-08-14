@@ -100,24 +100,24 @@ section {
 }
 
 
-@media (max-width: 542px) {
+@media (max-width: 500px) {
     .container {
-        font-size: calc((9.11 / 542) * 100vw);
+        font-size: calc((9.11 / 500) * 100vw);
     }
 
     .music-box {
-        bottom: calc((10 / 542) * 100vw);
+        bottom: calc((10 / 500) * 100vw);
 
         .label {
-            max-width: calc((300 / 542) * 100vw);
+            max-width: calc((300 / 500) * 100vw);
 
             .musicLabel {
-                font-size: calc((12 / 542) * 100vw);
+                font-size: calc((12 / 500) * 100vw);
             }
         }
 
         .player {
-            max-width: calc((55 / 542) * 100vw);
+            max-width: calc((55 / 500) * 100vw);
         }
     }
 }

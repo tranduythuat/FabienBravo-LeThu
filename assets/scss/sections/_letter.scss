@@ -37,11 +37,32 @@
                 top: 45%;
             }
         }
+
+        .group-name {
+            top: 2%;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #73342a;
+
+            .invite-text {
+                font-size: 12px;
+                font-family: $font-gotham;
+                text-transform: uppercase;
+                margin-bottom: 5%;
+                text-align: center;
+            }
+
+            .guest-name {
+                font-family: $font-MTDPortrait;
+                font-size: 32px;
+                margin-top: 8%;
+                text-align: center;
+            }
+        }
     }
 
     @media (max-width: 500px) {
-        max-width: calc((500 / 500) * 100vw);
-
         .content {
             img {
                 &.left {
@@ -50,6 +71,16 @@
 
                 &.right {
                     max-width: calc((250 / 500) * 100vw);
+                }
+            }
+
+            .group-name {
+                .invite-text {
+                    font-size: calc((12 / 500) * 100vw);
+                }
+
+                .guest-name {
+                    font-size: calc((32 / 500) * 100vw);
                 }
             }
         }

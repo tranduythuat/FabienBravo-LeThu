@@ -130,21 +130,21 @@ section {
   height: 100%;
 }
 
-@media (max-width: 542px) {
+@media (max-width: 500px) {
   .container {
-    font-size: 1.6808118081vw;
+    font-size: 1.822vw;
   }
   .music-box {
-    bottom: 1.8450184502vw;
+    bottom: 2vw;
   }
   .music-box .label {
-    max-width: 55.3505535055vw;
+    max-width: 60vw;
   }
   .music-box .label .musicLabel {
-    font-size: 2.2140221402vw;
+    font-size: 2.4vw;
   }
   .music-box .player {
-    max-width: 10.147601476vw;
+    max-width: 11vw;
   }
 }
 .spin {
@@ -295,15 +295,38 @@ section {
   max-width: 100%;
   top: 45%;
 }
+.letter-section .content .group-name {
+  top: 2%;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #73342a;
+}
+.letter-section .content .group-name .invite-text {
+  font-size: 12px;
+  font-family: "SVN-GothamBook", sans-serif;
+  text-transform: uppercase;
+  margin-bottom: 5%;
+  text-align: center;
+}
+.letter-section .content .group-name .guest-name {
+  font-family: "MTDPortrait", sans-serif;
+  font-size: 32px;
+  margin-top: 8%;
+  text-align: center;
+}
 @media (max-width: 500px) {
-  .letter-section {
-    max-width: 100vw;
-  }
   .letter-section .content img.left {
     max-width: 50vw;
   }
   .letter-section .content img.right {
     max-width: 50vw;
+  }
+  .letter-section .content .group-name .invite-text {
+    font-size: 2.4vw;
+  }
+  .letter-section .content .group-name .guest-name {
+    font-size: 6.4vw;
   }
 }
 
@@ -593,21 +616,76 @@ section {
   text-align-last: center;
 }
 @media (max-width: 500px) {
-  .dresscode .content .content .divider img {
+  .dresscode .content .divider img {
     max-width: 19.4vw;
   }
-  .dresscode .content .content .title {
+  .dresscode .content .title {
     font-size: 9vw;
   }
-  .dresscode .content .content .art-01 img {
+  .dresscode .content .art-01 img {
     max-width: 47vw;
   }
-  .dresscode .content .content .ourstory .title {
+  .dresscode .content .ourstory .title {
     font-size: 6.2vw;
   }
-  .dresscode .content .content .ourstory .art-02 img {
+  .dresscode .content .ourstory .art-02 img {
     max-width: 39.4vw;
   }
+}
+
+.album {
+  width: 100%;
+}
+.album .content {
+  width: 100%;
+}
+.album .content h2 {
+  font-family: "MTDPortrait", sans-serif;
+  font-size: 45px;
+  font-weight: 300;
+  color: #dba7b2;
+  margin: 10% 0 7%;
+}
+.album .content .swiper {
+  width: 100%;
+  aspect-ratio: 500/752;
+  margin: 0 auto;
+  padding-bottom: 10%;
+}
+.album .content .swiper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.album .content .swiper .swiper-button-next,
+.album .content .swiper .swiper-button-prev {
+  color: white;
+}
+.album .content .swiper .swiper-pagination-bullet-active {
+  background: #34393d;
+}
+.album .content .swiper .swiper-pagination-bullet {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+}
+@media (max-width: 500px) {
+  .album .content h2 {
+    font-size: 9vw;
+  }
+  .album .content .swiper .swiper-button-next:after,
+  .album .content .swiper .swiper-button-prev:after {
+    font-size: 8.8vw;
+  }
+  .album .content .swiper .swiper-pagination-bullet {
+    width: 3.2vw;
+    height: 3.2vw;
+  }
+}
+
+.swiper {
+  margin: 0 auto;
+  padding: 0 0 10% !important;
 }
 
 .rsvp {

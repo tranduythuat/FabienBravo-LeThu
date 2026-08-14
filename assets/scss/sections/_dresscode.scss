@@ -69,32 +69,30 @@
         }
 
         @media (max-width: 500px) {
-            .content {
-                .divider {
-                    img {
-                        max-width: calc((97 / 500) * 100vw);
-                    }
+            .divider {
+                img {
+                    max-width: calc((97 / 500) * 100vw);
                 }
+            }
 
+            .title {
+                font-size: calc((45 / 500) * 100vw);
+            }
+
+            .art-01 {
+                img {
+                    max-width: calc((235 / 500) * 100vw);
+                }
+            }
+
+            .ourstory {
                 .title {
-                    font-size: calc((45 / 500) * 100vw);
+                    font-size: calc((31 / 500) * 100vw);
                 }
 
-                .art-01 {
+                .art-02 {
                     img {
-                        max-width: calc((235 / 500) * 100vw);
-                    }
-                }
-
-                .ourstory {
-                    .title {
-                        font-size: calc((31 / 500) * 100vw);
-                    }
-
-                    .art-02 {
-                        img {
-                            max-width: calc((197 / 500) * 100vw);
-                        }
+                        max-width: calc((197 / 500) * 100vw);
                     }
                 }
             }
