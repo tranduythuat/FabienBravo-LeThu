@@ -39,6 +39,7 @@
         }
 
         .group-name {
+            width: 100%;
             top: 2%;
             position: absolute;
             left: 50%;
@@ -49,14 +50,13 @@
                 font-size: 12px;
                 font-family: $font-gotham;
                 text-transform: uppercase;
-                margin-bottom: 5%;
+                margin-bottom: 3%;
                 text-align: center;
             }
 
             .guest-name {
                 font-family: $font-MTDPortrait;
-                font-size: 32px;
-                margin-top: 8%;
+                font-size: 28px;
                 text-align: center;
             }
         }

@@ -297,6 +297,7 @@ section {
   top: 45%;
 }
 .letter-section .content .group-name {
+  width: 100%;
   top: 2%;
   position: absolute;
   left: 50%;
@@ -307,13 +308,12 @@ section {
   font-size: 12px;
   font-family: "SVN-GothamBook", sans-serif;
   text-transform: uppercase;
-  margin-bottom: 5%;
+  margin-bottom: 3%;
   text-align: center;
 }
 .letter-section .content .group-name .guest-name {
   font-family: "MTDPortrait", sans-serif;
-  font-size: 32px;
-  margin-top: 8%;
+  font-size: 28px;
   text-align: center;
 }
 @media (max-width: 500px) {
