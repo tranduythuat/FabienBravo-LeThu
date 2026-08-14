@@ -751,9 +751,7 @@
     const {
       name,
       confirm,
-      guest_info,
-      related,
-      note,
+      guests_number,
     } = data;
 
     // =========================
@@ -783,19 +781,12 @@
     };
 
     const t = messages[lang] || messages.vi;
-    const validation = validateRSVPForm(form, data, lang);
-    renderRSVPValidationUI(form, validation);
+    // const validation = validateRSVPForm(form, data, lang);
+    // renderRSVPValidationUI(form, validation);
 
-    if (!validation.isValid) {
-      // Swal.fire({
-      //   title: t.validationTitle || "Thiếu thông tin",
-      //   text: validation.message,
-      //   icon: "warning",
-      //   confirmButtonText: "OK",
-      //   confirmButtonColor: "#3c7fc2",
-      // });
-      return;
-    }
+    // if (!validation.isValid) {
+    //   return;
+    // }
 
     // =========================
     // Loading popup
@@ -808,7 +799,7 @@
       didOpen: () => Swal.showLoading(),
     });
 
-    const sheetURL = "?sheet=confirm";
+    const sheetURL = "https://script.google.com/macros/s/AKfycbzUDTHL2n5V3EHfwKC-dqx9dd1xfa-pY4X8hdZiiLRWMs7YVhiw9tPz7eV2JUrH8r0m/exec?sheet=confirm";
 
     try {
       const res = await fetch(sheetURL, {
@@ -817,9 +808,7 @@
         body: new URLSearchParams({
           name,
           confirm,
-          guest_info,
-          related: related ?? "",
-          note,
+          guests_number,
         }),
       });
 
@@ -868,7 +857,7 @@
     const form = document.forms["rsvpForm"];
     if (form) {
       bindRSVPFieldEvents(form);
-      form.addEventListener("submit", (e) => handleFormSubmit(e, "en"));
+      form.addEventListener("submit", (e) => handleFormSubmit(e, "vi"));
     }
   }
 
