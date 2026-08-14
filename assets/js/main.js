@@ -150,6 +150,7 @@
     tl.set(".container", { display: "block", opacity: 1 })
       .set(".container .content", { opacity: 1 })
       .fromTo(".wax", { opacity: "1", y: 0, duration: 1.5 }, { opacity: "0", y: 120, duration: 1 },)
+      .to(".group-name", { opacity: "0", y: -120, duration: 1.5 }, "<")
       .to(".left", { x: -250, duration: 2.5 },)
       .to(".right", { x: 250, duration: 2.5 }, "<")
       .set(".hand-click", { display: "none" }, "-=1")
