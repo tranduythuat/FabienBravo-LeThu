@@ -17,27 +17,28 @@
 
         .title {
             font-family: $font-MTDPortrait;
-            font-size: 40px;
+            font-size: 32px;
             margin-bottom: 5%;
             color: $title-color;
         }
 
         p {
-            font-size: 9.11px;
+            font-size: 10px;
             line-height: 2;
             margin-top: 4%;
-            padding: 0 30%;
+            padding: 0 28%;
             text-align: justify;
             text-align-last: center;
+            text-transform: uppercase;
         }
 
         @media (max-width: 500px) {
             .title {
-                font-size: calc((40 / 500) * 100vw);
+                font-size: calc((32 / 500) * 100vw);
             }
 
             p {
-                font-size: calc((9.11 / 500) * 100vw);
+                font-size: calc((10 / 500) * 100vw);
             }
         }
     }

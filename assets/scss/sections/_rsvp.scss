@@ -12,6 +12,11 @@
         padding-top: 30%;
         position: relative;
 
+        &.fr {
+            background: unset;
+            padding-top: 5%;
+        }
+
         .flower {
             position: absolute;
             bottom: 0;
@@ -21,6 +26,19 @@
 
         .header {
             padding: 5% 18%;
+
+            &.fr {
+                padding: 0 8%;
+
+                .title {
+                    font-size: 30px;
+                    margin-bottom: 5%;
+                }
+
+                .subtext {
+                    text-transform: uppercase;
+                }
+            }
 
             .title {
                 font-size: 38px;
@@ -45,6 +63,37 @@
         .rsvp-form {
             display: block;
             padding: 5% 14%;
+
+            &.fr {
+                padding: 0% 8%;
+
+                .button-group {
+                    grid-template-columns: 1fr;
+
+                    .radio-label {
+                        padding: 2%;
+                        aspect-ratio: 192 / 18;
+                    }
+                }
+
+                .form-group {
+                    .subtitle {
+                        font-size: 11px;
+                        margin-top: 10%;
+                        margin-bottom: 4%;
+                    }
+
+                    &.confirm,
+                    &.confirm-stay {
+                        margin-bottom: 10%;
+                    }
+
+                    input::placeholder,
+                    textarea::placeholder {
+                        text-transform: uppercase;
+                    }
+                }
+            }
 
             .button-group {
                 display: grid;
@@ -72,7 +121,7 @@
                     text-align: center;
                     display: flex;
                     align-items: center;
-                    border: 1px solid $secondary-color;
+                    border: 1px solid $primary-color;
                     aspect-ratio: 192 / 42;
 
                     &:hover {
@@ -81,7 +130,7 @@
                 }
 
                 .radio-wrapper input[type="radio"]:checked+.radio-label {
-                    background: $secondary-color;
+                    background: $title-color;
                     color: $text-color;
                 }
             }
@@ -100,7 +149,7 @@
                     font-size: 10px;
                     color: #333;
                     outline: none;
-                    border: 1px solid $secondary-color;
+                    border: 1px solid $title-color;
                     transition: border-color 0.3s ease;
                     // text-transform: uppercase;
                 }
@@ -112,9 +161,9 @@
                 }
 
                 textarea {
-                    aspect-ratio: 500 / 100;
-                    resize: vertical;
+                    aspect-ratio: 500 / 85;
                     font-family: inherit;
+                    resize: none;
                 }
 
                 textarea::placeholder {
@@ -211,6 +260,12 @@
             }
 
             .header {
+                &.fr {
+                    .title {
+                        font-size: calc((30 / 500) * 100vw);
+                    }
+                }
+
                 .title {
                     font-size: calc((38 / 500) * 100vw);
                 }
@@ -221,6 +276,14 @@
             }
 
             .rsvp-form {
+                &.fr {
+                    .form-group {
+                        .subtitle {
+                            font-size: calc((11 / 500) * 100vw);
+                        }
+                    }
+                }
+
                 .button-group {
                     .radio-label {
                         border-radius: calc((8 / 500) * 100vw);

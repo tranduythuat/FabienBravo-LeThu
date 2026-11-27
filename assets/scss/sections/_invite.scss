@@ -26,6 +26,7 @@
             .text {
                 line-height: 2;
                 text-transform: uppercase;
+                margin-bottom: 2%;
             }
 
             .couple-name {
@@ -33,6 +34,10 @@
                 font-size: 32px;
                 color: $title-color;
                 margin: 5% 0;
+
+                &.fr {
+                    font-size: 42px;
+                }
             }
         }
 
@@ -48,10 +53,8 @@
             .label {
                 text-transform: uppercase;
                 margin-bottom: 3%;
-
-                .bold {
-                    font-family: $font-gothamBold;
-                }
+                font-size: 11px;
+                font-family: $font-gothamBold;
             }
 
             .name {
@@ -70,7 +73,11 @@
         }
 
         .location-block-02 {
-            .time-label {}
+            .time-label {
+                text-transform: uppercase;
+                font-size: 11px;
+                font-family: $font-gothamBold;
+            }
 
             .date-time {
                 font-family: $font-gothamBold;
@@ -89,6 +96,24 @@
                 font-size: 38px;
                 color: $title-color;
                 margin-bottom: 5%;
+            }
+
+            .address {
+                font-size: 11px;
+            }
+        }
+
+        .location-block-03 {
+            margin-top: 5%;
+
+            .time-label {
+                text-transform: uppercase;
+                font-size: 11px;
+                font-family: $font-gothamBold;
+            }
+
+            .address {
+                font-size: 11px;
             }
         }
 
@@ -122,6 +147,10 @@
             .invite-text {
                 .couple-name {
                     font-size: calc((32 / 500) * 100vw);
+
+                    &.fr {
+                        font-size: calc((42 / 500) * 100vw);
+                    }
                 }
             }
 
@@ -132,6 +161,10 @@
             }
 
             .location-block-01 {
+                .time-label {
+                    font-size: calc((11 / 500) * 100vw);
+                }
+
                 .name {
                     font-size: calc((15 / 500) * 100vw);
                 }
@@ -144,12 +177,30 @@
             }
 
             .location-block-02 {
+                .time-label {
+                    font-size: calc((11 / 500) * 100vw);
+                }
+
                 .date-time {
                     font-size: calc((33 / 500) * 100vw);
                 }
 
                 .location-name {
                     font-size: calc((38 / 500) * 100vw);
+                }
+
+                .address {
+                    font-size: calc((11 / 500) * 100vw);
+                }
+            }
+
+            .location-block-03 {
+                .time-label {
+                    font-size: calc((11 / 500) * 100vw);
+                }
+
+                .address {
+                    font-size: calc((11 / 500) * 100vw);
                 }
             }
 

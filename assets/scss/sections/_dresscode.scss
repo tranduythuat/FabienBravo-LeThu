@@ -28,10 +28,13 @@
 
             .bold {
                 font-family: $font-gothamBold;
+                text-transform: uppercase;
             }
         }
 
         .art-01 {
+            margin-bottom: 5%;
+
             img {
                 max-width: 235px;
             }

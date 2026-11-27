@@ -359,24 +359,25 @@ section {
 }
 .our-story .content .title {
   font-family: "MTDPortrait", sans-serif;
-  font-size: 40px;
+  font-size: 32px;
   margin-bottom: 5%;
   color: #dba7b2;
 }
 .our-story .content p {
-  font-size: 9.11px;
+  font-size: 10px;
   line-height: 2;
   margin-top: 4%;
-  padding: 0 30%;
+  padding: 0 28%;
   text-align: justify;
   text-align-last: center;
+  text-transform: uppercase;
 }
 @media (max-width: 500px) {
   .our-story .content .title {
-    font-size: 8vw;
+    font-size: 6.4vw;
   }
   .our-story .content p {
-    font-size: 1.822vw;
+    font-size: 2vw;
   }
 }
 
@@ -401,12 +402,16 @@ section {
 .invite .content .invite-text .text {
   line-height: 2;
   text-transform: uppercase;
+  margin-bottom: 2%;
 }
 .invite .content .invite-text .couple-name {
   font-family: "MTDPortrait", sans-serif;
   font-size: 32px;
   color: #dba7b2;
   margin: 5% 0;
+}
+.invite .content .invite-text .couple-name.fr {
+  font-size: 42px;
 }
 .invite .content .divider-01 {
   margin: 10%;
@@ -417,8 +422,7 @@ section {
 .invite .content .location-block-01 .label {
   text-transform: uppercase;
   margin-bottom: 3%;
-}
-.invite .content .location-block-01 .label .bold {
+  font-size: 11px;
   font-family: "SVN-gothamBold", sans-serif;
 }
 .invite .content .location-block-01 .name {
@@ -431,6 +435,11 @@ section {
 }
 .invite .content .divider-02 img {
   max-width: 97px;
+}
+.invite .content .location-block-02 .time-label {
+  text-transform: uppercase;
+  font-size: 11px;
+  font-family: "SVN-gothamBold", sans-serif;
 }
 .invite .content .location-block-02 .date-time {
   font-family: "SVN-gothamBold", sans-serif;
@@ -447,6 +456,20 @@ section {
   font-size: 38px;
   color: #dba7b2;
   margin-bottom: 5%;
+}
+.invite .content .location-block-02 .address {
+  font-size: 11px;
+}
+.invite .content .location-block-03 {
+  margin-top: 5%;
+}
+.invite .content .location-block-03 .time-label {
+  text-transform: uppercase;
+  font-size: 11px;
+  font-family: "SVN-gothamBold", sans-serif;
+}
+.invite .content .location-block-03 .address {
+  font-size: 11px;
 }
 .invite .content .btn-wrap {
   margin-top: 5%;
@@ -473,8 +496,14 @@ section {
   .invite .content .invite-text .couple-name {
     font-size: 6.4vw;
   }
+  .invite .content .invite-text .couple-name.fr {
+    font-size: 8.4vw;
+  }
   .invite .content .divider-01 img {
     max-width: 4.4vw;
+  }
+  .invite .content .location-block-01 .time-label {
+    font-size: 2.2vw;
   }
   .invite .content .location-block-01 .name {
     font-size: 3vw;
@@ -482,11 +511,23 @@ section {
   .invite .content .divider-02 img {
     max-width: 19.4vw;
   }
+  .invite .content .location-block-02 .time-label {
+    font-size: 2.2vw;
+  }
   .invite .content .location-block-02 .date-time {
     font-size: 6.6vw;
   }
   .invite .content .location-block-02 .location-name {
     font-size: 7.6vw;
+  }
+  .invite .content .location-block-02 .address {
+    font-size: 2.2vw;
+  }
+  .invite .content .location-block-03 .time-label {
+    font-size: 2.2vw;
+  }
+  .invite .content .location-block-03 .address {
+    font-size: 2.2vw;
   }
   .invite .content .btn-wrap .map-btn {
     font-size: 2.2vw;
@@ -511,6 +552,19 @@ section {
   flex-direction: column;
   align-items: center;
 }
+.timeline .content.fr {
+  aspect-ratio: unset;
+  background: unset;
+}
+.timeline .content.fr .title {
+  margin-top: 5%;
+}
+.timeline .content .divider {
+  margin: 5%;
+}
+.timeline .content .divider img {
+  max-width: 97px;
+}
 .timeline .content .title {
   font-size: 45px;
   font-family: "MTDPortrait", sans-serif;
@@ -523,6 +577,9 @@ section {
   flex-direction: column;
   justify-content: flex-end;
   padding-top: 10%;
+}
+.timeline .content .timeline-items.fr .text-box p {
+  font-size: 11px;
 }
 .timeline .content .timeline-items .tl-item {
   display: flex;
@@ -553,6 +610,9 @@ section {
 @media (max-width: 500px) {
   .timeline .content .title {
     font-size: 9vw;
+  }
+  .timeline .content .timeline-items.fr .text-box p {
+    font-size: 2.2vw;
   }
   .timeline .content .timeline-items .tl-item .icon {
     max-width: 4.4vw;
@@ -587,6 +647,10 @@ section {
 }
 .dresscode .content .subtext .bold {
   font-family: "SVN-gothamBold", sans-serif;
+  text-transform: uppercase;
+}
+.dresscode .content .art-01 {
+  margin-bottom: 5%;
 }
 .dresscode .content .art-01 img {
   max-width: 235px;
@@ -700,6 +764,10 @@ section {
   padding-top: 30%;
   position: relative;
 }
+.rsvp .content.fr {
+  background: unset;
+  padding-top: 5%;
+}
 .rsvp .content .flower {
   position: absolute;
   bottom: 0;
@@ -708,6 +776,16 @@ section {
 }
 .rsvp .content .header {
   padding: 5% 18%;
+}
+.rsvp .content .header.fr {
+  padding: 0 8%;
+}
+.rsvp .content .header.fr .title {
+  font-size: 30px;
+  margin-bottom: 5%;
+}
+.rsvp .content .header.fr .subtext {
+  text-transform: uppercase;
 }
 .rsvp .content .header .title {
   font-size: 38px;
@@ -728,6 +806,28 @@ section {
 .rsvp .content .rsvp-form {
   display: block;
   padding: 5% 14%;
+}
+.rsvp .content .rsvp-form.fr {
+  padding: 0% 8%;
+}
+.rsvp .content .rsvp-form.fr .button-group {
+  grid-template-columns: 1fr;
+}
+.rsvp .content .rsvp-form.fr .button-group .radio-label {
+  padding: 2%;
+  aspect-ratio: 192/18;
+}
+.rsvp .content .rsvp-form.fr .form-group .subtitle {
+  font-size: 11px;
+  margin-top: 10%;
+  margin-bottom: 4%;
+}
+.rsvp .content .rsvp-form.fr .form-group.confirm, .rsvp .content .rsvp-form.fr .form-group.confirm-stay {
+  margin-bottom: 10%;
+}
+.rsvp .content .rsvp-form.fr .form-group input::placeholder,
+.rsvp .content .rsvp-form.fr .form-group textarea::placeholder {
+  text-transform: uppercase;
 }
 .rsvp .content .rsvp-form .button-group {
   display: grid;
@@ -753,14 +853,14 @@ section {
   text-align: center;
   display: flex;
   align-items: center;
-  border: 1px solid #fde5ea;
+  border: 1px solid #c9818e;
   aspect-ratio: 192/42;
 }
 .rsvp .content .rsvp-form .button-group .radio-label:hover {
   background: #dba7b2;
 }
 .rsvp .content .rsvp-form .button-group .radio-wrapper input[type=radio]:checked + .radio-label {
-  background: #fde5ea;
+  background: #dba7b2;
   color: #231f20;
 }
 .rsvp .content .rsvp-form .form-group {
@@ -777,7 +877,7 @@ section {
   font-size: 10px;
   color: #333;
   outline: none;
-  border: 1px solid #fde5ea;
+  border: 1px solid #dba7b2;
   transition: border-color 0.3s ease;
 }
 .rsvp .content .rsvp-form .form-group input[type=text]:focus,
@@ -786,9 +886,9 @@ section {
   outline: none;
 }
 .rsvp .content .rsvp-form .form-group textarea {
-  aspect-ratio: 500/100;
-  resize: vertical;
+  aspect-ratio: 500/85;
   font-family: inherit;
+  resize: none;
 }
 .rsvp .content .rsvp-form .form-group textarea::placeholder {
   white-space: pre-line;
@@ -861,11 +961,17 @@ section {
   .rsvp .content .flower {
     max-width: 22.2vw;
   }
+  .rsvp .content .header.fr .title {
+    font-size: 6vw;
+  }
   .rsvp .content .header .title {
     font-size: 7.6vw;
   }
   .rsvp .content .header hr {
     border-top: 0.4vw dashed #fde5ea;
+  }
+  .rsvp .content .rsvp-form.fr .form-group .subtitle {
+    font-size: 2.2vw;
   }
   .rsvp .content .rsvp-form .button-group .radio-label {
     border-radius: 1.6vw;
@@ -991,6 +1097,12 @@ section {
   flex-direction: column;
   padding-top: 10%;
 }
+.end .content.fr .text-block {
+  padding: 6% 8% 0;
+}
+.end .content.fr .text-block p {
+  margin-bottom: 2%;
+}
 .end .content .text-block {
   max-width: 338px;
   width: 100%;
@@ -1022,6 +1134,9 @@ section {
   align-items: center;
   flex-direction: column;
   margin-top: 5%;
+}
+.end .content .countdown.fr .title {
+  font-size: 32px;
 }
 .end .content .countdown .divider img {
   width: 32px;
@@ -1088,6 +1203,9 @@ section {
   max-width: 78px;
 }
 @media (max-width: 500px) {
+  .end .content .countdown.fr .title {
+    font-size: 6.4vw;
+  }
   .end .content .countdown .divider img {
     width: 6.4vw;
   }

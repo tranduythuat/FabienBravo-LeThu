@@ -14,6 +14,23 @@
         flex-direction: column;
         align-items: center;
 
+        &.fr {
+            aspect-ratio: unset;
+            background: unset;
+
+            .title {
+                margin-top: 5%;
+            }
+        }
+
+        .divider {
+            margin: 5%;
+
+            img {
+                max-width: 97px;
+            }
+        }
+
         .title {
             font-size: 45px;
             font-family: $font-MTDPortrait;
@@ -27,6 +44,12 @@
             flex-direction: column;
             justify-content: flex-end;
             padding-top: 10%;
+
+            &.fr {
+                .text-box p {
+                    font-size: 11px;
+                }
+            }
 
             .tl-item {
                 @include flex-center;
@@ -74,6 +97,12 @@
             }
 
             .timeline-items {
+                &.fr {
+                    .text-box p {
+                        font-size: calc((11 / 500) * 100vw);
+                    }
+                }
+
                 .tl-item {
                     .icon {
                         max-width: calc((22 / 500) * 100vw);
