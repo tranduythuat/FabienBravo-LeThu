@@ -59,8 +59,12 @@
 
             .name {
                 font-family: $font-gothamBold;
-                font-size: 15px;
+                font-size: 20px;
                 color: $title-color;
+            }
+
+            .address {
+                font-size: 12px;
             }
         }
 
@@ -73,6 +77,8 @@
         }
 
         .location-block-02 {
+            margin-top: 10%;
+
             .time-label {
                 text-transform: uppercase;
                 font-size: 11px;
@@ -98,9 +104,7 @@
                 margin-bottom: 5%;
             }
 
-            .address {
-                font-size: 11px;
-            }
+
         }
 
         .location-block-03 {
@@ -166,7 +170,11 @@
                 }
 
                 .name {
-                    font-size: calc((15 / 500) * 100vw);
+                    font-size: calc((20 / 500) * 100vw);
+                }
+
+                .address {
+                    font-size: calc((12 / 500) * 100vw);
                 }
             }
 

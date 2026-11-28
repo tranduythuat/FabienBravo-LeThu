@@ -280,6 +280,7 @@ section {
 }
 .letter-section .content img {
   position: absolute;
+  width: 100%;
 }
 .letter-section .content img.left {
   max-width: 250px;
@@ -290,7 +291,7 @@ section {
   max-width: 250px;
   top: 0;
   right: 0;
-  opacity: 1;
+  transform: scaleX(-1);
 }
 .letter-section .content img.wax {
   max-width: 100%;
@@ -427,14 +428,20 @@ section {
 }
 .invite .content .location-block-01 .name {
   font-family: "SVN-gothamBold", sans-serif;
-  font-size: 15px;
+  font-size: 20px;
   color: #dba7b2;
+}
+.invite .content .location-block-01 .address {
+  font-size: 12px;
 }
 .invite .content .divider-02 {
   margin: 10% 0;
 }
 .invite .content .divider-02 img {
   max-width: 97px;
+}
+.invite .content .location-block-02 {
+  margin-top: 10%;
 }
 .invite .content .location-block-02 .time-label {
   text-transform: uppercase;
@@ -456,9 +463,6 @@ section {
   font-size: 38px;
   color: #dba7b2;
   margin-bottom: 5%;
-}
-.invite .content .location-block-02 .address {
-  font-size: 11px;
 }
 .invite .content .location-block-03 {
   margin-top: 5%;
@@ -506,7 +510,10 @@ section {
     font-size: 2.2vw;
   }
   .invite .content .location-block-01 .name {
-    font-size: 3vw;
+    font-size: 4vw;
+  }
+  .invite .content .location-block-01 .address {
+    font-size: 2.4vw;
   }
   .invite .content .divider-02 img {
     max-width: 19.4vw;
