@@ -9,6 +9,44 @@
         @include flex-center;
         flex-direction: column;
 
+        &.fr {
+            .title {
+                font-size: 35px;
+                font-family: $font-gotham;
+            }
+
+            .title-second {
+                font-size: 24px;
+                font-family: $font-gotham;
+                color: $title-color;
+                margin-bottom: 3%;
+            }
+
+            .subtext {
+                font-size: 12px;
+                line-height: 1.5;
+                margin-bottom: 5%;
+
+                p.bold {
+                    font-size: 16px;
+                }
+
+                p {
+                    margin-bottom: 3%;
+                }
+            }
+
+            .heart-icon {
+                margin-bottom: 5%;
+
+                img {
+                    max-width: 15px;
+                    width: 100%;
+                    height: auto;
+                }
+            }
+        }
+
         .divider {
             img {
                 max-width: 97px;
@@ -33,6 +71,14 @@
         }
 
         .art-01 {
+            margin-bottom: 5%;
+
+            img {
+                max-width: 235px;
+            }
+        }
+
+        .art-02 {
             margin-bottom: 5%;
 
             img {
@@ -72,6 +118,30 @@
         }
 
         @media (max-width: 500px) {
+            &.fr {
+                .title {
+                    font-size: calc((35 / 500) * 100vw);
+                }
+
+                .title-second {
+                    font-size: calc((24 / 500) * 100vw);
+                }
+
+                .subtext {
+                    font-size: calc((12 / 500) * 100vw);
+
+                    p.bold {
+                        font-size: calc((16 / 500) * 100vw);
+                    }
+                }
+
+                .heart-icon {
+                    img {
+                        max-width: calc((15 / 500) * 100vw);
+                    }
+                }
+            }
+
             .divider {
                 img {
                     max-width: calc((97 / 500) * 100vw);
@@ -82,7 +152,8 @@
                 font-size: calc((45 / 500) * 100vw);
             }
 
-            .art-01 {
+            .art-01,
+            .art-02 {
                 img {
                     max-width: calc((235 / 500) * 100vw);
                 }

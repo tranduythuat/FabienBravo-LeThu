@@ -1,7 +1,7 @@
 @charset "UTF-8";
 @font-face {
   font-family: "SVN-GothamBold";
-  src: url("../../assets/fonts/SVN-GothamBold.woff2") format("woff2"), url("../fonts/SVN-GothamBold.woff") format("woff");
+  src: url("../../assets/fonts/SVN-GothamBold.woff2") format("woff2"), url("../../fonts/SVN-GothamBold.woff") format("woff");
   font-weight: normal;
   font-style: normal;
 }
@@ -13,7 +13,13 @@
 }
 @font-face {
   font-family: "SVN-GothamBook";
-  src: url("../../assets/fonts/SVN-GothamBook.woff2") format("woff2"), url("../fonts/SVN-GothamBook.woff") format("woff");
+  src: url("../../assets/fonts/SVN-GothamBook.woff2") format("woff2"), url("../../fonts/SVN-GothamBook.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "SVN-Gotham";
+  src: url("../../assets/fonts/SVN-Gotham.woff2") format("woff2"), url("../../fonts/SVN-Gotham.woff") format("woff");
   font-weight: normal;
   font-style: normal;
 }
@@ -340,8 +346,34 @@ section {
   width: 100%;
   background: url("../../assets/images/couple/hero.png") no-repeat center/cover;
   display: flex;
-  justify-content: space-between;
-  align-items: center;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 15%;
+}
+.hero .content .label {
+  text-transform: uppercase;
+  font-size: 14px;
+  color: #3f3f3f;
+}
+.hero .content .couple-name {
+  font-family: "SVN-Gotham", sans-serif;
+  font-size: 28px;
+  color: #c9818e;
+}
+.hero .content .date {
+  color: #3f3f3f;
+  font-size: 16px;
+}
+@media (max-width: 500px) {
+  .hero .content .label {
+    font-size: 2.8vw;
+  }
+  .hero .content .couple-name {
+    font-size: 5.6vw;
+  }
+  .hero .content .date {
+    font-size: 3.2vw;
+  }
 }
 
 .our-story {
@@ -373,9 +405,18 @@ section {
   text-align-last: center;
   text-transform: uppercase;
 }
+.our-story .content.fr .title {
+  font-family: "SVN-Gotham", sans-serif;
+  font-size: 26px;
+  margin-bottom: 2%;
+}
+.our-story .content.fr p {
+  font-size: 9px;
+  text-align: center;
+}
 @media (max-width: 500px) {
   .our-story .content .title {
-    font-size: 6.4vw;
+    font-size: 5.2vw;
   }
   .our-story .content p {
     font-size: 2vw;
@@ -394,6 +435,13 @@ section {
   align-items: center;
   padding: 5% 0;
 }
+.invite .content.fr .invite-text {
+  font-size: 10px;
+  margin-top: 0;
+}
+.invite .content.fr .parent-info .bride-family {
+  font-size: 12px;
+}
 .invite .content .parent-info .bold {
   font-family: "SVN-gothamBold", sans-serif;
 }
@@ -406,7 +454,7 @@ section {
   margin-bottom: 2%;
 }
 .invite .content .invite-text .couple-name {
-  font-family: "MTDPortrait", sans-serif;
+  font-family: "SVN-Gotham", sans-serif;
   font-size: 32px;
   color: #dba7b2;
   margin: 5% 0;
@@ -464,16 +512,40 @@ section {
   color: #dba7b2;
   margin-bottom: 5%;
 }
-.invite .content .location-block-03 {
-  margin-top: 5%;
+.invite .content .invitation-card .date-header {
+  font-family: "SVN-Gotham", sans-serif;
+  font-size: 20px;
+  color: #dba7b2;
 }
-.invite .content .location-block-03 .time-label {
-  text-transform: uppercase;
-  font-size: 11px;
-  font-family: "SVN-gothamBold", sans-serif;
+.invite .content .invitation-card .sub-header {
+  font-family: "SVN-GothamBook", sans-serif;
+  font-size: 14px;
+  margin: 4%;
 }
-.invite .content .location-block-03 .address {
-  font-size: 11px;
+.invite .content .invitation-card .info-block {
+  margin-bottom: 6%;
+  line-height: 1.5;
+}
+.invite .content .invitation-card .info-block .time-title {
+  font-size: 14px;
+  font-family: "SVN-Gotham", sans-serif;
+}
+.invite .content .invitation-card .info-block .venue-title {
+  font-family: "SVN-Gotham", sans-serif;
+  font-size: 16px;
+  color: #dba7b2;
+}
+.invite .content .invitation-card .info-block .address-line {
+  font-family: "SVN-GothamBook", sans-serif;
+  font-size: 12px;
+}
+.invite .content .invitation-card .info-block .note-italic {
+  font-size: 12px;
+  font-style: italic;
+}
+.invite .content .invitation-card .footer-message {
+  font-size: 14px;
+  font-style: italic;
 }
 .invite .content .btn-wrap {
   margin-top: 5%;
@@ -497,6 +569,12 @@ section {
   max-width: 384px;
 }
 @media (max-width: 500px) {
+  .invite .content.fr .invite-text {
+    font-size: 2vw;
+  }
+  .invite .content.fr .parent-info .bride-family {
+    font-size: 2.4vw;
+  }
   .invite .content .invite-text .couple-name {
     font-size: 6.4vw;
   }
@@ -530,11 +608,26 @@ section {
   .invite .content .location-block-02 .address {
     font-size: 2.2vw;
   }
-  .invite .content .location-block-03 .time-label {
-    font-size: 2.2vw;
+  .invite .content .invitation-card .date-header {
+    font-size: 4vw;
   }
-  .invite .content .location-block-03 .address {
-    font-size: 2.2vw;
+  .invite .content .invitation-card .sub-header {
+    font-size: 2.8vw;
+  }
+  .invite .content .invitation-card .info-block .time-title {
+    font-size: 2.8vw;
+  }
+  .invite .content .invitation-card .info-block .venue-title {
+    font-size: 3.2vw;
+  }
+  .invite .content .invitation-card .info-block .address-line {
+    font-size: 2.4vw;
+  }
+  .invite .content .invitation-card .info-block .note-italic {
+    font-size: 2.4vw;
+  }
+  .invite .content .invitation-card .footer-message {
+    font-size: 2.8vw;
   }
   .invite .content .btn-wrap .map-btn {
     font-size: 2.2vw;
@@ -560,11 +653,13 @@ section {
   align-items: center;
 }
 .timeline .content.fr {
-  aspect-ratio: unset;
-  background: unset;
+  aspect-ratio: 500/926;
+  background: url("../../assets/images/timeline_bg_01.png") no-repeat top/90%;
 }
 .timeline .content.fr .title {
   margin-top: 5%;
+  font-family: "SVN-Gotham", sans-serif;
+  font-size: 35px;
 }
 .timeline .content .divider {
   margin: 5%;
@@ -585,8 +680,17 @@ section {
   justify-content: flex-end;
   padding-top: 10%;
 }
-.timeline .content .timeline-items.fr .text-box p {
-  font-size: 11px;
+.timeline .content .timeline-items.fr .tl-item {
+  margin-bottom: 2%;
+}
+.timeline .content .timeline-items.fr .tl-item .text-box p {
+  font-size: 13px;
+  margin-bottom: 2%;
+}
+.timeline .content .timeline-items.fr .tl-item .text-box p.subtitle {
+  font-size: 12px;
+  font-style: italic;
+  text-transform: unset;
 }
 .timeline .content .timeline-items .tl-item {
   display: flex;
@@ -615,11 +719,17 @@ section {
   font-family: "SVN-gothamBold", sans-serif;
 }
 @media (max-width: 500px) {
+  .timeline .content.fr .title {
+    font-size: 7vw;
+  }
   .timeline .content .title {
     font-size: 9vw;
   }
-  .timeline .content .timeline-items.fr .text-box p {
-    font-size: 2.2vw;
+  .timeline .content .timeline-items.fr .tl-item .text-box p {
+    font-size: 2.6vw;
+  }
+  .timeline .content .timeline-items.fr .tl-item .text-box p.subtitle {
+    font-size: 2.4vw;
   }
   .timeline .content .timeline-items .tl-item .icon {
     max-width: 4.4vw;
@@ -638,6 +748,35 @@ section {
   justify-content: center;
   align-items: center;
   flex-direction: column;
+}
+.dresscode .content.fr .title {
+  font-size: 35px;
+  font-family: "SVN-Gotham", sans-serif;
+}
+.dresscode .content.fr .title-second {
+  font-size: 24px;
+  font-family: "SVN-Gotham", sans-serif;
+  color: #dba7b2;
+  margin-bottom: 3%;
+}
+.dresscode .content.fr .subtext {
+  font-size: 12px;
+  line-height: 1.5;
+  margin-bottom: 5%;
+}
+.dresscode .content.fr .subtext p.bold {
+  font-size: 16px;
+}
+.dresscode .content.fr .subtext p {
+  margin-bottom: 3%;
+}
+.dresscode .content.fr .heart-icon {
+  margin-bottom: 5%;
+}
+.dresscode .content.fr .heart-icon img {
+  max-width: 15px;
+  width: 100%;
+  height: auto;
 }
 .dresscode .content .divider img {
   max-width: 97px;
@@ -660,6 +799,12 @@ section {
   margin-bottom: 5%;
 }
 .dresscode .content .art-01 img {
+  max-width: 235px;
+}
+.dresscode .content .art-02 {
+  margin-bottom: 5%;
+}
+.dresscode .content .art-02 img {
   max-width: 235px;
 }
 .dresscode .content .ourstory {
@@ -688,13 +833,29 @@ section {
   text-align-last: center;
 }
 @media (max-width: 500px) {
+  .dresscode .content.fr .title {
+    font-size: 7vw;
+  }
+  .dresscode .content.fr .title-second {
+    font-size: 4.8vw;
+  }
+  .dresscode .content.fr .subtext {
+    font-size: 2.4vw;
+  }
+  .dresscode .content.fr .subtext p.bold {
+    font-size: 3.2vw;
+  }
+  .dresscode .content.fr .heart-icon img {
+    max-width: 3vw;
+  }
   .dresscode .content .divider img {
     max-width: 19.4vw;
   }
   .dresscode .content .title {
     font-size: 9vw;
   }
-  .dresscode .content .art-01 img {
+  .dresscode .content .art-01 img,
+  .dresscode .content .art-02 img {
     max-width: 47vw;
   }
   .dresscode .content .ourstory .title {
@@ -710,6 +871,10 @@ section {
 }
 .album .content {
   width: 100%;
+}
+.album .content.fr h2 {
+  font-family: "SVN-Gotham", sans-serif;
+  font-size: 32px;
 }
 .album .content h2 {
   font-family: "MTDPortrait", sans-serif;
@@ -742,6 +907,9 @@ section {
   display: inline-block;
 }
 @media (max-width: 500px) {
+  .album .content.fr h2 {
+    font-size: 6.4vw;
+  }
   .album .content h2 {
     font-size: 9vw;
   }
@@ -764,7 +932,6 @@ section {
   width: 100%;
 }
 .rsvp .content {
-  aspect-ratio: 500/744;
   background: url("../../assets/images/rsvp_bg.png") no-repeat center/90%;
   width: 100%;
   font-family: "SVN-GothamBook", sans-serif;
@@ -788,8 +955,9 @@ section {
   padding: 0 8%;
 }
 .rsvp .content .header.fr .title {
-  font-size: 30px;
+  font-size: 26px;
   margin-bottom: 5%;
+  font-family: "SVN-Gotham", sans-serif;
 }
 .rsvp .content .header.fr .subtext {
   text-transform: uppercase;
@@ -805,6 +973,7 @@ section {
   line-height: 2;
   text-align: justify;
   text-align-last: center;
+  font-size: 10px;
 }
 .rsvp .content .header hr {
   border-top: 2px dashed #fde5ea;
@@ -828,6 +997,7 @@ section {
   font-size: 11px;
   margin-top: 10%;
   margin-bottom: 4%;
+  font-family: "SVN-Gotham", sans-serif;
 }
 .rsvp .content .rsvp-form.fr .form-group.confirm, .rsvp .content .rsvp-form.fr .form-group.confirm-stay {
   margin-bottom: 10%;
@@ -897,9 +1067,19 @@ section {
   font-family: inherit;
   resize: none;
 }
+.rsvp .content .rsvp-form .form-group input::placeholder,
 .rsvp .content .rsvp-form .form-group textarea::placeholder {
   white-space: pre-line;
+  color: #333;
   /* Cho phép hiển thị xuống dòng trong placeholder */
+}
+.rsvp .content .rsvp-form .form-group.vegetarian {
+  margin-bottom: 18%;
+}
+.rsvp .content .rsvp-form .form-group.vegetarian .subtitle span {
+  font-size: 16px;
+  color: #c9818e;
+  line-height: 2;
 }
 .rsvp .content .rsvp-form .form-group.guest-number {
   display: flex;
@@ -969,7 +1149,10 @@ section {
     max-width: 22.2vw;
   }
   .rsvp .content .header.fr .title {
-    font-size: 6vw;
+    font-size: 5.2vw;
+  }
+  .rsvp .content .header.fr .subtext {
+    font-size: 2vw;
   }
   .rsvp .content .header .title {
     font-size: 7.6vw;
@@ -1143,7 +1326,14 @@ section {
   margin-top: 5%;
 }
 .end .content .countdown.fr .title {
-  font-size: 32px;
+  font-size: 28px;
+  font-family: "SVN-Gotham", sans-serif;
+}
+.end .content .countdown.fr .divider {
+  margin-bottom: 5%;
+}
+.end .content .countdown.fr .sub_text {
+  font-size: 14px;
 }
 .end .content .countdown .divider img {
   width: 32px;
@@ -1211,7 +1401,10 @@ section {
 }
 @media (max-width: 500px) {
   .end .content .countdown.fr .title {
-    font-size: 6.4vw;
+    font-size: 5.6vw;
+  }
+  .end .content .countdown.fr .sub_text {
+    font-size: 2.8vw;
   }
   .end .content .countdown .divider img {
     width: 6.4vw;
@@ -1235,6 +1428,64 @@ section {
   }
   .end .content .countdown .cake_img img {
     max-width: 15.6vw;
+  }
+}
+
+.rsvp-notice--fr {
+  border: 1px solid #ead4d8;
+  border-radius: 18px;
+  padding: 2rem 1.5rem;
+  font-family: "SVN-Gotham", sans-serif;
+}
+.rsvp-notice--fr .swal2-title {
+  color: #bd8391;
+  font-family: "SVN-Gotham", sans-serif;
+  font-size: 25px;
+  font-weight: 400;
+}
+.rsvp-notice--fr .swal2-html-container {
+  color: #625256;
+  font-family: "SVN-GothamBook", sans-serif;
+  line-height: 1.7;
+  font-size: 18px;
+}
+.rsvp-notice--fr .rsvp-notice__message,
+.rsvp-notice--fr .rsvp-notice__signoff,
+.rsvp-notice--fr .rsvp-notice__names {
+  margin: 0;
+}
+.rsvp-notice--fr .rsvp-notice__signoff {
+  margin-top: 0.8rem;
+}
+.rsvp-notice--fr .rsvp-notice__names {
+  margin-top: 0.35rem;
+  color: #625256;
+  font-family: "SVN-GothamBook", sans-serif;
+  font-size: 18px;
+}
+.rsvp-notice--fr .swal2-confirm {
+  min-width: 120px;
+  border-radius: 999px;
+  font-family: "SVN-Gotham", sans-serif;
+  background: #af838e;
+  font-size: 16px;
+}
+@media (max-width: 500px) {
+  .rsvp-notice--fr {
+    border-radius: 3.6vw;
+  }
+  .rsvp-notice--fr .swal2-title {
+    font-size: 5vw;
+  }
+  .rsvp-notice--fr .swal2-html-container {
+    font-size: 3.6vw;
+  }
+  .rsvp-notice--fr .rsvp-notice__names {
+    font-size: 3.6vw;
+  }
+  .rsvp-notice--fr .swal2-confirm {
+    min-width: 24vw;
+    font-size: 3.2vw;
   }
 }
 

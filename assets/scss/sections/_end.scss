@@ -58,7 +58,16 @@
 
             &.fr {
                 .title {
-                    font-size: 32px;
+                    font-size: 28px;
+                    font-family: $font-gotham;
+                }
+
+                .divider {
+                    margin-bottom: 5%;
+                }
+
+                .sub_text {
+                    font-size: 14px;
                 }
             }
 
@@ -80,7 +89,7 @@
             .sub_text {
                 margin: 5% 0 5%;
                 letter-spacing: 1.4px;
-                font-family: $font-gotham;
+                font-family: $font-gothamBook;
                 color: $text-color;
                 font-size: 12px;
             }
@@ -156,7 +165,11 @@
 
                 &.fr {
                     .title {
-                        font-size: calc((32 / 500) * 100vw);
+                        font-size: calc((28 / 500) * 100vw);
+                    }
+
+                    .sub_text {
+                        font-size: calc((14 / 500) * 100vw);
                     }
                 }
 

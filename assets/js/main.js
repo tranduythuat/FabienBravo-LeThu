@@ -730,9 +730,9 @@
     };
   }
 
-  async function handleFormSubmit(e, lang = "vi") {
+  async function handleFormSubmit(e, lang = "vi", sheet = "confirm") {
     e.preventDefault();
-    const form = document.forms["rsvpForm"];
+    const form = e.target;
 
     // form.addEventListener("submit", (e) => {
     //   e.preventDefault();
@@ -740,9 +740,6 @@
     //   const data = new FormData(form);
     //   console.log(Object.fromEntries(data));
     // });
-    if (!form) {
-      return;
-    }
 
     // const form = e.target;
     const formData = new FormData(form);
@@ -778,9 +775,30 @@
         errorServer: "OPPS! Server not found",
         errorRetry: "Try again",
       },
+
+      fr: {
+        sendingTitle: "Envoi en cours...",
+        sendingText: "Veuillez patienter un instant",
+        successTitle: "Merci pour votre réponse ! ♡",
+        successHtml:
+          '<p class="rsvp-notice__message">Votre réponse a bien été enregistrée.</p>' +
+          '<p class="rsvp-notice__signoff">On vous embrasse !</p>' +
+          '<p class="rsvp-notice__names">Fabien &amp; Le Thu</p>',
+        errorTitle: "Erreur !",
+        errorServer: "OUPS ! Serveur introuvable.",
+        errorRetry: "Réessayer",
+      }
     };
 
     const t = messages[lang] || messages.vi;
+    const showSuccessNotice = () => Swal.fire({
+      title: t.successTitle,
+      ...(lang === "fr" ? { html: t.successHtml } : { text: t.successText }),
+      icon: "success",
+      customClass: lang === "fr" ? { popup: "rsvp-notice--fr" } : undefined,
+      confirmButtonText: "OK",
+      confirmButtonColor: "#3c7fc2",
+    });
     // const validation = validateRSVPForm(form, data, lang);
     // renderRSVPValidationUI(form, validation);
 
@@ -791,6 +809,14 @@
     // =========================
     // Loading popup
     // =========================
+
+
+    showSuccessNotice();
+
+    return;
+
+
+
     Swal.fire({
       title: t.sendingTitle,
       text: t.sendingText,
@@ -799,7 +825,10 @@
       didOpen: () => Swal.showLoading(),
     });
 
-    const sheetURL = "https://script.google.com/macros/s/AKfycbzUDTHL2n5V3EHfwKC-dqx9dd1xfa-pY4X8hdZiiLRWMs7YVhiw9tPz7eV2JUrH8r0m/exec?sheet=confirm";
+
+
+    // const sheetURL = "https://script.google.com/macros/s/AKfycbzUDTHL2n5V3EHfwKC-dqx9dd1xfa-pY4X8hdZiiLRWMs7YVhiw9tPz7eV2JUrH8r0m/exec?sheet=confirm";
+    const sheetURL = `https://script.google.com/macros/s/AKfycbzUDTHL2n5V3EHfwKC-dqx9dd1xfa-pY4X8hdZiiLRWMs7YVhiw9tPz7eV2JUrH8r0m/exec?sheet=${sheet}`;
 
     try {
       const res = await fetch(sheetURL, {
@@ -833,13 +862,7 @@
       form.reset();
       clearRSVPValidationUI(form);
 
-      Swal.fire({
-        title: t.successTitle,
-        text: t.successText,
-        icon: "success",
-        confirmButtonText: "OK",
-        confirmButtonColor: "#3c7fc2",
-      });
+      showSuccessNotice();
     } catch (error) {
       console.error("Error:", error);
 
@@ -855,9 +878,15 @@
 
   function initRSVP() {
     const form = document.forms["rsvpForm"];
+    const formFr = document.forms["rsvpForm-fr"];
     if (form) {
       bindRSVPFieldEvents(form);
-      form.addEventListener("submit", (e) => handleFormSubmit(e, "vi"));
+      form.addEventListener("submit", (e) => handleFormSubmit(e, "vi", "confirm"));
+    }
+
+    if (formFr) {
+      // bindRSVPFieldEvents(formFr);
+      formFr.addEventListener("submit", (e) => handleFormSubmit(e, "fr", "confirm-fr"));
     }
   }
 

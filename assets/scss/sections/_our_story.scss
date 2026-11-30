@@ -32,9 +32,22 @@
             text-transform: uppercase;
         }
 
+        &.fr {
+            .title {
+                font-family: $font-gotham;
+                font-size: 26px;
+                margin-bottom: 2%;
+            }
+
+            p {
+                font-size: 9px;
+                text-align: center;
+            }
+        }
+
         @media (max-width: 500px) {
             .title {
-                font-size: calc((32 / 500) * 100vw);
+                font-size: calc((26 / 500) * 100vw);
             }
 
             p {

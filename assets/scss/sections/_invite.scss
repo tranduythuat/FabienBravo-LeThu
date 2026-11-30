@@ -13,11 +13,25 @@
         align-items: center;
         padding: 5% 0;
 
+        &.fr {
+            .invite-text {
+                font-size: 10px;
+                margin-top: 0;
+            }
+
+            .parent-info {
+                .bride-family {
+                    font-size: 12px;
+                }
+            }
+        }
+
         .parent-info {
             .bold {
                 font-family: $font-gothamBold;
             }
         }
+
 
         .invite-text {
 
@@ -30,7 +44,7 @@
             }
 
             .couple-name {
-                font-family: $font-MTDPortrait;
+                font-family: $font-gotham;
                 font-size: 32px;
                 color: $title-color;
                 margin: 5% 0;
@@ -103,24 +117,53 @@
                 color: $title-color;
                 margin-bottom: 5%;
             }
-
-
         }
 
-        .location-block-03 {
-            margin-top: 5%;
-
-            .time-label {
-                text-transform: uppercase;
-                font-size: 11px;
-                font-family: $font-gothamBold;
+        .invitation-card {
+            .date-header {
+                font-family: $font-gotham;
+                font-size: 20px;
+                color: $title-color;
             }
 
-            .address {
-                font-size: 11px;
+            .sub-header {
+                font-family: $font-gothamBook;
+                font-size: 14px;
+                margin: 4%;
+            }
+
+            .info-block {
+                margin-bottom: 6%;
+                line-height: 1.5;
+
+                .time-title {
+                    font-size: 14px;
+                    font-family: $font-gotham;
+                }
+
+                .venue-title {
+                    font-family: $font-gotham;
+                    font-size: 16px;
+                    color: $title-color;
+                }
+
+                .address-line {
+                    font-family: $font-gothamBook;
+                    font-size: 12px;
+                }
+
+                .note-italic {
+                    font-size: 12px;
+                    font-style: italic;
+                }
+
+            }
+
+            .footer-message {
+                font-size: 14px;
+                font-style: italic;
             }
         }
-
 
         .btn-wrap {
             margin-top: 5%;
@@ -148,6 +191,19 @@
         }
 
         @media (max-width: 500px) {
+
+            &.fr {
+                .invite-text {
+                    font-size: calc((10 / 500) * 100vw);
+                }
+
+                .parent-info {
+                    .bride-family {
+                        font-size: calc((12 / 500) * 100vw);
+                    }
+                }
+            }
+
             .invite-text {
                 .couple-name {
                     font-size: calc((32 / 500) * 100vw);
@@ -202,13 +258,36 @@
                 }
             }
 
-            .location-block-03 {
-                .time-label {
-                    font-size: calc((11 / 500) * 100vw);
+            .invitation-card {
+                .date-header {
+                    font-size: calc((20 / 500) * 100vw);
                 }
 
-                .address {
-                    font-size: calc((11 / 500) * 100vw);
+                .sub-header {
+                    font-size: calc((14 / 500) * 100vw);
+                }
+
+                .info-block {
+                    .time-title {
+                        font-size: calc((14 / 500) * 100vw);
+                    }
+
+                    .venue-title {
+                        font-size: calc((16 / 500) * 100vw);
+                    }
+
+                    .address-line {
+                        font-size: calc((12 / 500) * 100vw);
+                    }
+
+                    .note-italic {
+                        font-size: calc((12 / 500) * 100vw);
+                    }
+
+                }
+
+                .footer-message {
+                    font-size: calc((14 / 500) * 100vw);
                 }
             }
 

@@ -8,6 +8,13 @@
     .content {
         width: 100%;
 
+        &.fr {
+            h2 {
+                font-family: $font-gotham;
+                font-size: 32px;
+            }
+        }
+
         h2 {
             font-family: $font-MTDPortrait;
             font-size: 45px;
@@ -47,6 +54,12 @@
 
     @media (max-width: 500px) {
         .content {
+
+            &.fr {
+                h2 {
+                    font-size: calc((32 / 500) * 100vw);
+                }
+            }
 
             h2 {
                 font-size: calc((45 / 500) * 100vw);
