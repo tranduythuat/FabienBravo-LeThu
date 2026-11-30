@@ -15,33 +15,33 @@
 
         .label {
             text-transform: uppercase;
-            font-size: 14px;
+            font-size: 17px;
             color: #3f3f3f;
         }
 
         .couple-name {
             font-family: $font-gotham;
-            font-size: 28px;
-            color: #c9818eff;
+            font-size: 32px;
+            color: rgb(217, 118, 137);
         }
 
         .date {
-            color: #3f3f3f;
-            font-size: 16px;
+            color: #000000;
+            font-size: 19px;
         }
 
 
         @media (max-width: 500px) {
             .label {
-                font-size: calc((14 / 500) * 100vw);
+                font-size: calc((17 / 500) * 100vw);
             }
 
             .couple-name {
-                font-size: calc((28 / 500) * 100vw);
+                font-size: calc((32 / 500) * 100vw);
             }
 
             .date {
-                font-size: calc((16 / 500) * 100vw);
+                font-size: calc((19 / 500) * 100vw);
             }
         }
     }

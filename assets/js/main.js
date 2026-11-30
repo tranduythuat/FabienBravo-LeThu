@@ -741,15 +741,22 @@
     //   console.log(Object.fromEntries(data));
     // });
 
-    // const form = e.target;
     const formData = new FormData(form);
-    const data = Object.fromEntries(formData.entries());
+    const data = {
+      name: formData.get("name") || "",
+      confirm: formData.get("confirm") || "",
+      guests_number: formData.get("guests_number") || "",
+    };
 
-    const {
-      name,
-      confirm,
-      guests_number,
-    } = data;
+    if (lang === "fr") {
+      data.companion_name = formData.get("companion_name") || "";
+      data.meal_preference = formData.get("meal_preference") || "";
+      data.confirm_stay = formData.get("confirm_stay") || "";
+      data.accommodation_guest_count = formData.get("accommodation_guest_count") || "";
+      data.dietary = formData.get("dietary") || "";
+      data.song = formData.get("song") || "";
+      data.wish = formData.get("wish") || "";
+    }
 
     // =========================
     // i18n Messages
@@ -809,14 +816,6 @@
     // =========================
     // Loading popup
     // =========================
-
-
-    showSuccessNotice();
-
-    return;
-
-
-
     Swal.fire({
       title: t.sendingTitle,
       text: t.sendingText,
@@ -834,11 +833,7 @@
       const res = await fetch(sheetURL, {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: new URLSearchParams({
-          name,
-          confirm,
-          guests_number,
-        }),
+        body: new URLSearchParams(data),
       });
 
       // Nếu server lỗi HTTP
@@ -946,7 +941,7 @@
     initPage();
     // initLetterAnimation();
     initAnimations();
-    loadGuest();
+    // loadGuest();
     initSwiper();
     initMusic();
     // initDresscodeAnimation();

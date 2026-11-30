@@ -15,13 +15,13 @@
         align-items: center;
 
         &.fr {
-            aspect-ratio: 500 / 926;
-            background: url('../../assets/images/timeline_bg_01.png') no-repeat top / 90%;
+            aspect-ratio: 500 / 1100;
+            background: url('../../assets/images/timeline_bg_01.png') no-repeat top / 93%;
 
             .title {
                 margin-top: 5%;
                 font-family: $font-gotham;
-                font-size: 35px;
+                font-size: 38px;
             }
         }
 
@@ -52,11 +52,11 @@
                     margin-bottom: 2%;
 
                     .text-box p {
-                        font-size: 13px;
+                        font-size: 16px;
                         margin-bottom: 2%;
 
                         &.subtitle {
-                            font-size: 12px;
+                            font-size: 16px;
                             font-style: italic;
                             text-transform: unset;
                         }
@@ -107,7 +107,7 @@
         @media (max-width: 500px) {
             &.fr {
                 .title {
-                    font-size: calc((35 / 500) * 100vw);
+                    font-size: calc((38 / 500) * 100vw);
                 }
             }
 
@@ -119,10 +119,10 @@
                 &.fr {
                     .tl-item {
                         .text-box p {
-                            font-size: calc((13 / 500) * 100vw);
+                            font-size: calc((16 / 500) * 100vw);
 
                             &.subtitle {
-                                font-size: calc((12 / 500) * 100vw);
+                                font-size: calc((16 / 500) * 100vw);
                             }
                         }
                     }

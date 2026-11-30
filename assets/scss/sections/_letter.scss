@@ -17,6 +17,29 @@
         width: 100%;
         position: relative;
 
+        &.fr {
+            .group-name {
+                aspect-ratio: 500 / 100;
+                top: 0;
+                display: flex;
+                justify-content: center;
+                flex-direction: column;
+
+                .invite-text {
+                    font-size: 14px;
+                    margin-bottom: 0%;
+                }
+
+                .guest-name {
+                    font-family: $font-gotham;
+                    font-size: 21px;
+                    text-align: center;
+                    line-height: 1;
+                    margin: 1%;
+                }
+            }
+        }
+
         img {
             position: absolute;
             width: 100%;
@@ -67,6 +90,20 @@
 
     @media (max-width: 500px) {
         .content {
+
+            &.fr {
+                .group-name {
+
+                    .invite-text {
+                        font-size: calc((14 / 500) * 100vw);
+                    }
+
+                    .guest-name {
+                        font-size: calc((21 / 500) * 100vw);
+                    }
+                }
+            }
+
             img {
                 &.left {
                     max-width: calc((250 / 500) * 100vw);

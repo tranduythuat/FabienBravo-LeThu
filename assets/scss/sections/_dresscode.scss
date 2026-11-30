@@ -11,24 +11,24 @@
 
         &.fr {
             .title {
-                font-size: 35px;
+                font-size: 38px;
                 font-family: $font-gotham;
             }
 
             .title-second {
-                font-size: 24px;
+                font-size: 27px;
                 font-family: $font-gotham;
                 color: $title-color;
                 margin-bottom: 3%;
             }
 
             .subtext {
-                font-size: 12px;
+                font-size: 15px;
                 line-height: 1.5;
                 margin-bottom: 5%;
 
                 p.bold {
-                    font-size: 16px;
+                    font-size: 19px;
                 }
 
                 p {
@@ -40,7 +40,7 @@
                 margin-bottom: 5%;
 
                 img {
-                    max-width: 15px;
+                    max-width: 18px;
                     width: 100%;
                     height: auto;
                 }
@@ -120,24 +120,24 @@
         @media (max-width: 500px) {
             &.fr {
                 .title {
-                    font-size: calc((35 / 500) * 100vw);
+                    font-size: calc((38 / 500) * 100vw);
                 }
 
                 .title-second {
-                    font-size: calc((24 / 500) * 100vw);
+                    font-size: calc((27 / 500) * 100vw);
                 }
 
                 .subtext {
-                    font-size: calc((12 / 500) * 100vw);
+                    font-size: calc((15 / 500) * 100vw);
 
                     p.bold {
-                        font-size: calc((16 / 500) * 100vw);
+                        font-size: calc((19 / 500) * 100vw);
                     }
                 }
 
                 .heart-icon {
                     img {
-                        max-width: calc((15 / 500) * 100vw);
+                        max-width: calc((18 / 500) * 100vw);
                     }
                 }
             }

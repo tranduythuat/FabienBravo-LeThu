@@ -110,6 +110,12 @@ section {
   height: 100%;
   overflow: hidden;
 }
+.music-box .label.fr {
+  right: 35%;
+}
+.music-box .label.fr .musicLabel {
+  padding: 3% 12% 5%;
+}
 .music-box .label .musicLabel {
   width: 100%;
   text-align: left;
@@ -284,6 +290,24 @@ section {
   width: 100%;
   position: relative;
 }
+.letter-section .content.fr .group-name {
+  aspect-ratio: 500/100;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+.letter-section .content.fr .group-name .invite-text {
+  font-size: 14px;
+  margin-bottom: 0%;
+}
+.letter-section .content.fr .group-name .guest-name {
+  font-family: "SVN-Gotham", sans-serif;
+  font-size: 21px;
+  text-align: center;
+  line-height: 1;
+  margin: 1%;
+}
 .letter-section .content img {
   position: absolute;
   width: 100%;
@@ -324,6 +348,12 @@ section {
   text-align: center;
 }
 @media (max-width: 500px) {
+  .letter-section .content.fr .group-name .invite-text {
+    font-size: 2.8vw;
+  }
+  .letter-section .content.fr .group-name .guest-name {
+    font-size: 4.2vw;
+  }
   .letter-section .content img.left {
     max-width: 50vw;
   }
@@ -352,27 +382,27 @@ section {
 }
 .hero .content .label {
   text-transform: uppercase;
-  font-size: 14px;
+  font-size: 17px;
   color: #3f3f3f;
 }
 .hero .content .couple-name {
   font-family: "SVN-Gotham", sans-serif;
-  font-size: 28px;
-  color: #c9818e;
+  font-size: 32px;
+  color: rgb(217, 118, 137);
 }
 .hero .content .date {
-  color: #3f3f3f;
-  font-size: 16px;
+  color: #000000;
+  font-size: 19px;
 }
 @media (max-width: 500px) {
   .hero .content .label {
-    font-size: 2.8vw;
+    font-size: 3.4vw;
   }
   .hero .content .couple-name {
-    font-size: 5.6vw;
+    font-size: 6.4vw;
   }
   .hero .content .date {
-    font-size: 3.2vw;
+    font-size: 3.8vw;
   }
 }
 
@@ -382,7 +412,7 @@ section {
 .our-story .content {
   aspect-ratio: 500/710;
   width: 100%;
-  background: url("../../assets/images/our_story_bg.png") no-repeat center/95%;
+  background: url("../../assets/images/our_story_bg.png") no-repeat center/100%;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -407,11 +437,13 @@ section {
 }
 .our-story .content.fr .title {
   font-family: "SVN-Gotham", sans-serif;
-  font-size: 26px;
+  font-size: 27px;
   margin-bottom: 2%;
 }
 .our-story .content.fr p {
-  font-size: 9px;
+  padding: 0 27%;
+  margin-top: 2%;
+  font-size: 12px;
   text-align: center;
 }
 @media (max-width: 500px) {
@@ -422,10 +454,10 @@ section {
     font-size: 2vw;
   }
   .our-story .content.fr .title {
-    font-size: 5.2vw;
+    font-size: 5.4vw;
   }
   .our-story .content.fr p {
-    font-size: 1.8vw;
+    font-size: 2.4vw;
   }
 }
 
@@ -442,11 +474,11 @@ section {
   padding: 5% 0;
 }
 .invite .content.fr .invite-text {
-  font-size: 10px;
+  font-size: 13px;
   margin-top: 0;
 }
 .invite .content.fr .parent-info .bride-family {
-  font-size: 12px;
+  font-size: 15px;
 }
 .invite .content .parent-info .bold {
   font-family: "SVN-gothamBold", sans-serif;
@@ -520,12 +552,12 @@ section {
 }
 .invite .content .invitation-card .date-header {
   font-family: "SVN-Gotham", sans-serif;
-  font-size: 20px;
+  font-size: 23px;
   color: #dba7b2;
 }
 .invite .content .invitation-card .sub-header {
   font-family: "SVN-GothamBook", sans-serif;
-  font-size: 14px;
+  font-size: 17px;
   margin: 4%;
 }
 .invite .content .invitation-card .info-block {
@@ -533,24 +565,24 @@ section {
   line-height: 1.5;
 }
 .invite .content .invitation-card .info-block .time-title {
-  font-size: 14px;
+  font-size: 17px;
   font-family: "SVN-Gotham", sans-serif;
 }
 .invite .content .invitation-card .info-block .venue-title {
   font-family: "SVN-Gotham", sans-serif;
-  font-size: 16px;
+  font-size: 19px;
   color: #dba7b2;
 }
 .invite .content .invitation-card .info-block .address-line {
   font-family: "SVN-GothamBook", sans-serif;
-  font-size: 12px;
+  font-size: 15px;
 }
 .invite .content .invitation-card .info-block .note-italic {
-  font-size: 12px;
+  font-size: 15px;
   font-style: italic;
 }
 .invite .content .invitation-card .footer-message {
-  font-size: 14px;
+  font-size: 17px;
   font-style: italic;
 }
 .invite .content .btn-wrap {
@@ -576,10 +608,10 @@ section {
 }
 @media (max-width: 500px) {
   .invite .content.fr .invite-text {
-    font-size: 2vw;
+    font-size: 2.6vw;
   }
   .invite .content.fr .parent-info .bride-family {
-    font-size: 2.4vw;
+    font-size: 3vw;
   }
   .invite .content .invite-text .couple-name {
     font-size: 6.4vw;
@@ -615,25 +647,25 @@ section {
     font-size: 2.2vw;
   }
   .invite .content .invitation-card .date-header {
-    font-size: 4vw;
+    font-size: 4.6vw;
   }
   .invite .content .invitation-card .sub-header {
-    font-size: 2.8vw;
+    font-size: 3.4vw;
   }
   .invite .content .invitation-card .info-block .time-title {
-    font-size: 2.8vw;
+    font-size: 3.4vw;
   }
   .invite .content .invitation-card .info-block .venue-title {
-    font-size: 3.2vw;
+    font-size: 3.8vw;
   }
   .invite .content .invitation-card .info-block .address-line {
-    font-size: 2.4vw;
+    font-size: 3vw;
   }
   .invite .content .invitation-card .info-block .note-italic {
-    font-size: 2.4vw;
+    font-size: 3vw;
   }
   .invite .content .invitation-card .footer-message {
-    font-size: 2.8vw;
+    font-size: 3.4vw;
   }
   .invite .content .btn-wrap .map-btn {
     font-size: 2.2vw;
@@ -659,13 +691,13 @@ section {
   align-items: center;
 }
 .timeline .content.fr {
-  aspect-ratio: 500/926;
-  background: url("../../assets/images/timeline_bg_01.png") no-repeat top/90%;
+  aspect-ratio: 500/1100;
+  background: url("../../assets/images/timeline_bg_01.png") no-repeat top/93%;
 }
 .timeline .content.fr .title {
   margin-top: 5%;
   font-family: "SVN-Gotham", sans-serif;
-  font-size: 35px;
+  font-size: 38px;
 }
 .timeline .content .divider {
   margin: 5%;
@@ -690,11 +722,11 @@ section {
   margin-bottom: 2%;
 }
 .timeline .content .timeline-items.fr .tl-item .text-box p {
-  font-size: 13px;
+  font-size: 16px;
   margin-bottom: 2%;
 }
 .timeline .content .timeline-items.fr .tl-item .text-box p.subtitle {
-  font-size: 12px;
+  font-size: 16px;
   font-style: italic;
   text-transform: unset;
 }
@@ -726,16 +758,16 @@ section {
 }
 @media (max-width: 500px) {
   .timeline .content.fr .title {
-    font-size: 7vw;
+    font-size: 7.6vw;
   }
   .timeline .content .title {
     font-size: 9vw;
   }
   .timeline .content .timeline-items.fr .tl-item .text-box p {
-    font-size: 2.6vw;
+    font-size: 3.2vw;
   }
   .timeline .content .timeline-items.fr .tl-item .text-box p.subtitle {
-    font-size: 2.4vw;
+    font-size: 3.2vw;
   }
   .timeline .content .timeline-items .tl-item .icon {
     max-width: 4.4vw;
@@ -756,22 +788,22 @@ section {
   flex-direction: column;
 }
 .dresscode .content.fr .title {
-  font-size: 35px;
+  font-size: 38px;
   font-family: "SVN-Gotham", sans-serif;
 }
 .dresscode .content.fr .title-second {
-  font-size: 24px;
+  font-size: 27px;
   font-family: "SVN-Gotham", sans-serif;
   color: #dba7b2;
   margin-bottom: 3%;
 }
 .dresscode .content.fr .subtext {
-  font-size: 12px;
+  font-size: 15px;
   line-height: 1.5;
   margin-bottom: 5%;
 }
 .dresscode .content.fr .subtext p.bold {
-  font-size: 16px;
+  font-size: 19px;
 }
 .dresscode .content.fr .subtext p {
   margin-bottom: 3%;
@@ -780,7 +812,7 @@ section {
   margin-bottom: 5%;
 }
 .dresscode .content.fr .heart-icon img {
-  max-width: 15px;
+  max-width: 18px;
   width: 100%;
   height: auto;
 }
@@ -840,19 +872,19 @@ section {
 }
 @media (max-width: 500px) {
   .dresscode .content.fr .title {
-    font-size: 7vw;
+    font-size: 7.6vw;
   }
   .dresscode .content.fr .title-second {
-    font-size: 4.8vw;
+    font-size: 5.4vw;
   }
   .dresscode .content.fr .subtext {
-    font-size: 2.4vw;
+    font-size: 3vw;
   }
   .dresscode .content.fr .subtext p.bold {
-    font-size: 3.2vw;
+    font-size: 3.8vw;
   }
   .dresscode .content.fr .heart-icon img {
-    max-width: 3vw;
+    max-width: 3.6vw;
   }
   .dresscode .content .divider img {
     max-width: 19.4vw;
@@ -880,7 +912,7 @@ section {
 }
 .album .content.fr h2 {
   font-family: "SVN-Gotham", sans-serif;
-  font-size: 32px;
+  font-size: 35px;
 }
 .album .content h2 {
   font-family: "MTDPortrait", sans-serif;
@@ -914,7 +946,7 @@ section {
 }
 @media (max-width: 500px) {
   .album .content.fr h2 {
-    font-size: 6.4vw;
+    font-size: 7vw;
   }
   .album .content h2 {
     font-size: 9vw;
@@ -961,12 +993,14 @@ section {
   padding: 0 8%;
 }
 .rsvp .content .header.fr .title {
-  font-size: 26px;
+  font-size: 29px;
   margin-bottom: 5%;
   font-family: "SVN-Gotham", sans-serif;
 }
 .rsvp .content .header.fr .subtext {
+  text-align: center;
   text-transform: uppercase;
+  font-size: 13px;
 }
 .rsvp .content .header .title {
   font-size: 38px;
@@ -998,12 +1032,20 @@ section {
 .rsvp .content .rsvp-form.fr .button-group .radio-label {
   padding: 2%;
   aspect-ratio: 192/18;
+  font-size: 12px;
+  border: 2px solid #dba7b2;
 }
 .rsvp .content .rsvp-form.fr .form-group .subtitle {
-  font-size: 11px;
+  font-size: 15px;
   margin-top: 10%;
   margin-bottom: 4%;
   font-family: "SVN-Gotham", sans-serif;
+}
+.rsvp .content .rsvp-form.fr .form-group input[type=text],
+.rsvp .content .rsvp-form.fr .form-group input[type=number],
+.rsvp .content .rsvp-form.fr .form-group textarea {
+  font-size: 12px;
+  border: 2px solid #dba7b2;
 }
 .rsvp .content .rsvp-form.fr .form-group.confirm, .rsvp .content .rsvp-form.fr .form-group.confirm-stay {
   margin-bottom: 10%;
@@ -1134,6 +1176,9 @@ section {
   transition: background 0.3s ease;
   margin: 10% 0;
 }
+.rsvp .content .rsvp-form .submit-btn.fr {
+  font-size: 12px;
+}
 .rsvp .content .rsvp-form .submit-btn:hover {
   background: #c9818e;
   opacity: 0.9;
@@ -1155,10 +1200,10 @@ section {
     max-width: 22.2vw;
   }
   .rsvp .content .header.fr .title {
-    font-size: 5.2vw;
+    font-size: 5.8vw;
   }
   .rsvp .content .header.fr .subtext {
-    font-size: 2vw;
+    font-size: 2.6vw;
   }
   .rsvp .content .header .title {
     font-size: 7.6vw;
@@ -1166,8 +1211,16 @@ section {
   .rsvp .content .header hr {
     border-top: 0.4vw dashed #fde5ea;
   }
+  .rsvp .content .rsvp-form.fr .button-group .radio-label {
+    font-size: 2.4vw;
+  }
   .rsvp .content .rsvp-form.fr .form-group .subtitle {
-    font-size: 2.2vw;
+    font-size: 3vw;
+  }
+  .rsvp .content .rsvp-form.fr .form-group input[type=text],
+  .rsvp .content .rsvp-form.fr .form-group input[type=number],
+  .rsvp .content .rsvp-form.fr .form-group textarea {
+    font-size: 2.4vw;
   }
   .rsvp .content .rsvp-form.fr .form-group.vegetarian .subtitle span {
     font-size: 3.2vw;
@@ -1190,6 +1243,9 @@ section {
     font-size: 1.822vw;
     border-radius: 1.6vw;
     letter-spacing: 0.2vw;
+  }
+  .rsvp .content .rsvp-form .submit-btn.fr {
+    font-size: 2.4vw;
   }
   .rsvp label {
     font-size: 1.822vw;
@@ -1296,11 +1352,19 @@ section {
   flex-direction: column;
   padding-top: 10%;
 }
+.end .content.fr {
+  aspect-ratio: 500/780;
+  padding-top: 6%;
+}
 .end .content.fr .text-block {
-  padding: 6% 8% 0;
+  padding: 8% 6% 0;
+  max-width: 364px;
 }
 .end .content.fr .text-block p {
-  margin-bottom: 2%;
+  margin-bottom: 3%;
+  font-size: 13px;
+  text-align: center;
+  line-height: 1.6;
 }
 .end .content .text-block {
   max-width: 338px;
@@ -1325,6 +1389,12 @@ section {
   .end .content .text-block {
     max-width: 67.6vw;
   }
+  .end .content.fr .text-block {
+    max-width: 72.8vw;
+  }
+  .end .content.fr .text-block p {
+    font-size: 2.6vw;
+  }
 }
 .end .content .countdown {
   width: 100%;
@@ -1335,14 +1405,14 @@ section {
   margin-top: 5%;
 }
 .end .content .countdown.fr .title {
-  font-size: 28px;
+  font-size: 31px;
   font-family: "SVN-Gotham", sans-serif;
 }
 .end .content .countdown.fr .divider {
   margin-bottom: 5%;
 }
 .end .content .countdown.fr .sub_text {
-  font-size: 14px;
+  font-size: 17px;
 }
 .end .content .countdown .divider img {
   width: 32px;
@@ -1399,6 +1469,9 @@ section {
   z-index: 1;
   position: relative;
 }
+.end .content .countdown .countdown-box .time-box .label.fr {
+  font-size: 14px;
+}
 .end .content .countdown .invite_text {
   margin: 25% 0 8%;
   font-size: 24px;
@@ -1410,10 +1483,10 @@ section {
 }
 @media (max-width: 500px) {
   .end .content .countdown.fr .title {
-    font-size: 5.6vw;
+    font-size: 6.2vw;
   }
   .end .content .countdown.fr .sub_text {
-    font-size: 2.8vw;
+    font-size: 3.4vw;
   }
   .end .content .countdown .divider img {
     width: 6.4vw;
@@ -1430,6 +1503,9 @@ section {
   .end .content .countdown .countdown-box .time-box .label {
     font-size: 2.1vw;
     letter-spacing: 0.2vw;
+  }
+  .end .content .countdown .countdown-box .time-box .label.fr {
+    font-size: 2.8vw;
   }
   .end .content .countdown .invite_text {
     font-size: 4.8vw;

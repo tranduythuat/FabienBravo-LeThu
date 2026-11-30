@@ -31,13 +31,15 @@
                 padding: 0 8%;
 
                 .title {
-                    font-size: 26px;
+                    font-size: 29px;
                     margin-bottom: 5%;
                     font-family: $font-gotham;
                 }
 
                 .subtext {
+                    text-align: center;
                     text-transform: uppercase;
+                    font-size: 13px;
                 }
             }
 
@@ -75,15 +77,24 @@
                     .radio-label {
                         padding: 2%;
                         aspect-ratio: 192 / 18;
+                        font-size: 12px;
+                        border: 2px solid $title-color;
                     }
                 }
 
                 .form-group {
                     .subtitle {
-                        font-size: 11px;
+                        font-size: 15px;
                         margin-top: 10%;
                         margin-bottom: 4%;
                         font-family: $font-gotham;
+                    }
+
+                    input[type="text"],
+                    input[type="number"],
+                    textarea {
+                        font-size: 12px;
+                        border: 2px solid $title-color;
                     }
 
                     &.confirm,
@@ -244,6 +255,10 @@
                 letter-spacing: 1px;
                 transition: background 0.3s ease;
                 margin: 10% 0;
+
+                &.fr {
+                    font-size: 12px;
+                }
             }
 
             .submit-btn:hover {
@@ -277,11 +292,11 @@
             .header {
                 &.fr {
                     .title {
-                        font-size: calc((26 / 500) * 100vw);
+                        font-size: calc((29 / 500) * 100vw);
                     }
 
                     .subtext {
-                        font-size: calc((10 / 500) * 100vw);
+                        font-size: calc((13 / 500) * 100vw);
                     }
                 }
 
@@ -296,9 +311,22 @@
 
             .rsvp-form {
                 &.fr {
+                    .button-group {
+
+                        .radio-label {
+                            font-size: calc((12 / 500) * 100vw);
+                        }
+                    }
+
                     .form-group {
                         .subtitle {
-                            font-size: calc((11 / 500) * 100vw);
+                            font-size: calc((15 / 500) * 100vw);
+                        }
+
+                        input[type="text"],
+                        input[type="number"],
+                        textarea {
+                            font-size: calc((12 / 500) * 100vw);
                         }
                     }
 
@@ -335,6 +363,10 @@
                     font-size: calc((9.11 / 500) * 100vw);
                     border-radius: calc((8 / 500) * 100vw);
                     letter-spacing: calc((1 / 500) * 100vw);
+
+                    &.fr {
+                        font-size: calc((12 / 500) * 100vw);
+                    }
                 }
             }
         }

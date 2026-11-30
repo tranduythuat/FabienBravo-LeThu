@@ -15,13 +15,13 @@
 
         &.fr {
             .invite-text {
-                font-size: 10px;
+                font-size: 13px;
                 margin-top: 0;
             }
 
             .parent-info {
                 .bride-family {
-                    font-size: 12px;
+                    font-size: 15px;
                 }
             }
         }
@@ -122,13 +122,13 @@
         .invitation-card {
             .date-header {
                 font-family: $font-gotham;
-                font-size: 20px;
+                font-size: 23px;
                 color: $title-color;
             }
 
             .sub-header {
                 font-family: $font-gothamBook;
-                font-size: 14px;
+                font-size: 17px;
                 margin: 4%;
             }
 
@@ -137,30 +137,30 @@
                 line-height: 1.5;
 
                 .time-title {
-                    font-size: 14px;
+                    font-size: 17px;
                     font-family: $font-gotham;
                 }
 
                 .venue-title {
                     font-family: $font-gotham;
-                    font-size: 16px;
+                    font-size: 19px;
                     color: $title-color;
                 }
 
                 .address-line {
                     font-family: $font-gothamBook;
-                    font-size: 12px;
+                    font-size: 15px;
                 }
 
                 .note-italic {
-                    font-size: 12px;
+                    font-size: 15px;
                     font-style: italic;
                 }
 
             }
 
             .footer-message {
-                font-size: 14px;
+                font-size: 17px;
                 font-style: italic;
             }
         }
@@ -191,15 +191,14 @@
         }
 
         @media (max-width: 500px) {
-
             &.fr {
                 .invite-text {
-                    font-size: calc((10 / 500) * 100vw);
+                    font-size: calc((13 / 500) * 100vw);
                 }
 
                 .parent-info {
                     .bride-family {
-                        font-size: calc((12 / 500) * 100vw);
+                        font-size: calc((15 / 500) * 100vw);
                     }
                 }
             }
@@ -260,34 +259,34 @@
 
             .invitation-card {
                 .date-header {
-                    font-size: calc((20 / 500) * 100vw);
+                    font-size: calc((23 / 500) * 100vw);
                 }
 
                 .sub-header {
-                    font-size: calc((14 / 500) * 100vw);
+                    font-size: calc((17 / 500) * 100vw);
                 }
 
                 .info-block {
                     .time-title {
-                        font-size: calc((14 / 500) * 100vw);
+                        font-size: calc((17 / 500) * 100vw);
                     }
 
                     .venue-title {
-                        font-size: calc((16 / 500) * 100vw);
+                        font-size: calc((19 / 500) * 100vw);
                     }
 
                     .address-line {
-                        font-size: calc((12 / 500) * 100vw);
+                        font-size: calc((15 / 500) * 100vw);
                     }
 
                     .note-italic {
-                        font-size: calc((12 / 500) * 100vw);
+                        font-size: calc((15 / 500) * 100vw);
                     }
 
                 }
 
                 .footer-message {
-                    font-size: calc((14 / 500) * 100vw);
+                    font-size: calc((17 / 500) * 100vw);
                 }
             }
 

@@ -11,7 +11,7 @@
         &.fr {
             h2 {
                 font-family: $font-gotham;
-                font-size: 32px;
+                font-size: 35px;
             }
         }
 
@@ -57,7 +57,7 @@
 
             &.fr {
                 h2 {
-                    font-size: calc((32 / 500) * 100vw);
+                    font-size: calc((35 / 500) * 100vw);
                 }
             }
 

@@ -15,12 +15,18 @@
         padding-top: 10%;
 
         &.fr {
+            aspect-ratio: 500 / 780;
+            padding-top: 6%;
+
             .text-block {
-                padding: 6% 8% 0;
-                ;
+                padding: 8% 6% 0;
+                max-width: 364px;
 
                 p {
-                    margin-bottom: 2%;
+                    margin-bottom: 3%;
+                    font-size: 13px;
+                    text-align: center;
+                    line-height: 1.6;
                 }
             }
         }
@@ -48,6 +54,16 @@
             .text-block {
                 max-width: calc((338 / 500) * 100vw);
             }
+
+            &.fr {
+                .text-block {
+                    max-width: calc((364 / 500) * 100vw);
+
+                    p {
+                        font-size: calc((13 / 500) * 100vw);
+                    }
+                }
+            }
         }
 
         .countdown {
@@ -58,7 +74,7 @@
 
             &.fr {
                 .title {
-                    font-size: 28px;
+                    font-size: 31px;
                     font-family: $font-gotham;
                 }
 
@@ -67,7 +83,7 @@
                 }
 
                 .sub_text {
-                    font-size: 14px;
+                    font-size: 17px;
                 }
             }
 
@@ -130,6 +146,10 @@
                         font-weight: 500;
                         z-index: 1;
                         position: relative;
+
+                        &.fr {
+                            font-size: 14px;
+                        }
                     }
 
                     // &::before {
@@ -165,11 +185,11 @@
 
                 &.fr {
                     .title {
-                        font-size: calc((28 / 500) * 100vw);
+                        font-size: calc((31 / 500) * 100vw);
                     }
 
                     .sub_text {
-                        font-size: calc((14 / 500) * 100vw);
+                        font-size: calc((17 / 500) * 100vw);
                     }
                 }
 
@@ -196,6 +216,10 @@
                         .label {
                             font-size: calc((10.5 / 500) * 100vw);
                             letter-spacing: calc((1 / 500) * 100vw);
+
+                            &.fr {
+                                font-size: calc((14 / 500) * 100vw);
+                            }
                         }
                     }
 

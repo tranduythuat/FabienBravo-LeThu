@@ -72,6 +72,14 @@ section {
         height: 100%;
         overflow: hidden;
 
+        &.fr {
+            right: 35%;
+
+            .musicLabel {
+                padding: 3% 12% 5%;
+            }
+        }
+
         .musicLabel {
             width: 100%;
             text-align: left;
@@ -83,6 +91,8 @@ section {
             border-bottom-left-radius: 25px;
             border: 1px solid rgba(48, 44, 42, 0.124);
             opacity: .9;
+
+
         }
     }
 
