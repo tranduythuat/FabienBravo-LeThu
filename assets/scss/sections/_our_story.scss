@@ -47,11 +47,21 @@
 
         @media (max-width: 500px) {
             .title {
-                font-size: calc((26 / 500) * 100vw);
+                font-size: calc((32 / 500) * 100vw);
             }
 
             p {
                 font-size: calc((10 / 500) * 100vw);
+            }
+
+            &.fr {
+                .title {
+                    font-size: calc((26 / 500) * 100vw);
+                }
+
+                p {
+                    font-size: calc((9 / 500) * 100vw);
+                }
             }
         }
     }

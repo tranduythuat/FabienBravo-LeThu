@@ -416,10 +416,16 @@ section {
 }
 @media (max-width: 500px) {
   .our-story .content .title {
-    font-size: 5.2vw;
+    font-size: 6.4vw;
   }
   .our-story .content p {
     font-size: 2vw;
+  }
+  .our-story .content.fr .title {
+    font-size: 5.2vw;
+  }
+  .our-story .content.fr p {
+    font-size: 1.8vw;
   }
 }
 
