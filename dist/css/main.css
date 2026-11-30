@@ -1169,6 +1169,9 @@ section {
   .rsvp .content .rsvp-form.fr .form-group .subtitle {
     font-size: 2.2vw;
   }
+  .rsvp .content .rsvp-form.fr .form-group.vegetarian .subtitle span {
+    font-size: 3.2vw;
+  }
   .rsvp .content .rsvp-form .button-group .radio-label {
     border-radius: 1.6vw;
     border: 0.2vw solid #fde5ea;
