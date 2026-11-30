@@ -319,7 +319,7 @@ section {
   font-size: 23px;
   text-align: center;
   line-height: 1;
-  margin: 1%;
+  margin: 1% 5%;
 }
 .letter-section .content img {
   position: absolute;
@@ -365,7 +365,7 @@ section {
     font-size: 2.8vw;
   }
   .letter-section .content.fr .group-name .guest-name {
-    font-size: 4.2vw;
+    font-size: 4.6vw;
   }
   .letter-section .content img.left {
     max-width: 50vw;
