@@ -312,6 +312,7 @@ section {
 .letter-section .content.fr .group-name .invite-text {
   font-size: 14px;
   margin-bottom: 0%;
+  font-family: "Lora", sans-serif;
 }
 .letter-section .content.fr .group-name .guest-name {
   font-weight: 600;

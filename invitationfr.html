@@ -386,6 +386,40 @@
             <div class="field-error-message" data-field="companion_name"></div>
           </div>
 
+          <div class="form-group transport_needed">
+            <p class="subtitle" style="text-transform: uppercase;">
+              <span>ET POUR LE TRAJET ? </span><br>
+              DE LA MAIRIE AU DOMAINE, AVEZ-VOUS BESOIN D'UN MOYEN DE TRANSPORT ?
+            </p>
+            <div class="button-group transport_needed">
+              <div class="radio-wrapper">
+                <input type="radio" id="transport_needed_1" name="transport_needed" value="yes_one_seat" />
+                <label for="transport_needed_1" class="radio-label">
+                  OUI, UNE PETITE PLACE POUR MOI !
+                </label>
+              </div>
+              <div class="radio-wrapper">
+                <input type="radio" id="transport_needed_2" name="transport_needed" value="yes_two_seats" />
+                <label for="transport_needed_2" class="radio-label">
+                  OUI, DEUX PLACES POUR NOUS !
+                </label>
+              </div>
+              <div class="radio-wrapper">
+                <input type="radio" id="transport_needed_3" name="transport_needed" value="no_own_vehicle" />
+                <label for="transport_needed_3" class="radio-label">
+                  NON MERCI, JE SUIS MOTORISÉ(E) !
+                </label>
+              </div>
+              <div class="radio-wrapper">
+                <input type="radio" id="transport_needed_4" name="transport_needed" value="can_offer_seats" />
+                <label for="transport_needed_4" class="radio-label">
+                  J'AI DES PLACES LIBRES DANS MA VOITURE !
+                </label>
+              </div>
+            </div>
+            <div class="field-error-message" data-field="vegetarian"></div>
+          </div>
+
           <div class="form-group vegetarian">
             <p class="subtitle" style="text-transform: uppercase;">
               <span>Et dans votre assiette ? </span><br>
@@ -452,7 +486,7 @@
                           <i>/How many people are you bringing?/</i>
                         </div> -->
             <input type="text" id="guest-number-stay" name="accommodation_guest_count"
-              placeholder="Nombre de personnes à héberger" />
+              placeholder="Nombre de personnes souhaitant dormir sur place" />
           </div>
 
           <!-- <div class="form-group guest-number" data-animate="fade-in-end">

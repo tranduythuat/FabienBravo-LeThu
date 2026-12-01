@@ -750,6 +750,7 @@
 
     if (lang === "fr") {
       data.companion_name = formData.get("companion_name") || "";
+      data.transport_needed = formData.get("transport_needed") || "";
       data.meal_preference = formData.get("meal_preference") || "";
       data.confirm_stay = formData.get("confirm_stay") || "";
       data.accommodation_guest_count = formData.get("accommodation_guest_count") || "";
